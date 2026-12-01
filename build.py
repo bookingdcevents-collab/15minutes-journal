@@ -83,7 +83,7 @@ def head(title, desc, rel, og_img=None, url=None, ld=None, art=None):
               f'<meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(full)}"><meta property="og:image:secure_url" content="{esc(full)}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">'
               f'<meta property="og:site_name" content="{esc(SITE_NAME)}"><meta name="twitter:card" content="summary_large_image">')
     base = BASE_URL.rstrip("/")
-    canon = f'<link rel="canonical" href="{base}/{url or ""}"><meta property="og:url" content="{base}/{url or ""}"><meta property="og:locale" content="fr_CH">'
+    canon = f'<link rel="alternate" type="application/rss+xml" title="15 minutes" href="/feed.xml"><link rel="canonical" href="{base}/{url or ""}"><meta property="og:url" content="{base}/{url or ""}"><meta property="og:locale" content="fr_CH">'
     if not og_img:
         og = (f'<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}">'
               f'<meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{base}/logo-profil.png">'
@@ -311,6 +311,26 @@ def seo_files(arts):
     (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
 
+def rss_feed(arts):
+    """Flux RSS pour Make/Zapier : texte Facebook prêt à publier + image."""
+    from email.utils import format_datetime
+    import datetime
+    base = BASE_URL.rstrip("/")
+    tags = {"Mobilité": "#Vaud #Lausanne #Mobilité", "Région": "#Vaud #Lausanne #Romandie", "Sport": "#Vaud #Lausanne #Sport",
+            "Économie": "#Vaud #Romandie #Économie", "Société": "#Vaud #Lausanne #Société", "Culture": "#Vaud #Lausanne #Culture"}
+    items = ""
+    for a in arts[:20]:
+        link = f"{base}/article/{a['slug']}.html"
+        img = f"{base}/img/{a['slug']}.jpg"
+        d = datetime.datetime.fromisoformat(a["date"] + "T07:00:00+01:00")
+        msg = a.get("fb") or f"{a['title']}\n\n{a['summary']}\n\nLa suite : {link}\n\n{tags.get(a['category'], '#Vaud')} #15minutes"
+        items += (f"<item><title>{esc(a['title'])}</title><link>{link}</link><guid isPermaLink=\"true\">{link}</guid>"
+                  f"<pubDate>{format_datetime(d)}</pubDate><category>{esc(a['category'])}</category>"
+                  f"<description>{esc(msg)}</description><enclosure url=\"{img}\" type=\"image/jpeg\" length=\"0\"/></item>")
+    x = (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{esc(SITE_NAME)}</title><link>{base}/</link>'
+         f'<description>{esc(TAGLINE)}</description><language>fr-ch</language>{items}</channel></rss>')
+    (OUT / "feed.xml").write_text(x, encoding="utf-8")
+
 def main():
     arts = json.loads((ROOT / "articles.json").read_text(encoding="utf-8"))
     arts.sort(key=lambda a: a["date"], reverse=True)
@@ -377,6 +397,7 @@ def main():
     (OUT / "index.html").write_text(idx, encoding="utf-8")
     legal_pages(arts)
     seo_files(arts)
+    rss_feed(arts)
     print(f"{len(arts)} articles générés dans {OUT}")
 
 if __name__ == "__main__":
