@@ -1,5 +1,45 @@
 [
   {
+    "slug": "electricite-2027-lausanne-yverdon-tarifs-1er-janvier-nativa-moins-0-21-pour-cent-reseau-plus-4-7-pour-cent",
+    "title": "Électricité 2027 : pourquoi la facture lausannoise ne baisse presque pas, contrairement à celle d'Yverdon",
+    "category": "Économie",
+    "date": "2026-12-01",
+    "summary": "Dès le 1er janvier 2027, l'énergie coûte moins cher à Lausanne, mais le réseau augmente d'autant : la facture ne recule que de 0,21 %. À Yverdon, la baisse atteint 4,4 % pour les ménages.",
+    "body": [
+      "Bonne nouvelle pour le portefeuille, mais à peine perceptible : au 1er janvier 2027, la facture d'électricité des ménages lausannois ne bougera quasiment pas, alors que celle des Yverdonnois baissera plus nettement. Derrière cet écart se cache une mécanique tarifaire peu connue, qui explique pourquoi une baisse du prix de l'énergie ne se retrouve pas toujours sur la facture.",
+      "À Lausanne, les Services industriels (SiL) ont fixé leurs tarifs 2027 pour le produit standard « nativa », profil Simple. Selon la Ville, la facture d'un ménage de 2500 kWh par an (trois personnes, quatre pièces) recule de 0,21 %. Pour un studio de 1000 kWh, la baisse est de 0,18 %. En partant de la variation de 0,07 centime par kWh qui ressort des chiffres de la Ville, cela représente moins de deux francs par an pour le ménage type (estimation de la rédaction).",
+      "Pourquoi si peu ? Parce que la facture est un assemblage de blocs qui se compensent. Le prix de l'énergie baisse de 0,46 centime par kWh, soit 4,7 %, de 9,88 à 9,42 centimes. La Ville l'attribue au recul des prix sur les marchés de gros et à sa politique d'approvisionnement ; depuis 2024, la production de Lavey et celle de SI-REN sont attribuées aux clients de l'approvisionnement de base.",
+      "Mais l'utilisation du réseau augmente du même pourcentage : +4,7 %, de 12,10 à 12,67 centimes par kWh. Les SiL invoquent la hausse des coûts administratifs de gestion du réseau et le rattrapage du « fonds de différence de couverture », un mécanisme comptable qui récupère sur les tarifs suivants l'écart entre les coûts réels du réseau et les montants déjà facturés.",
+      "Les taxes et redevances reculent un peu, de 7,95 à 7,77 centimes par kWh à Lausanne. Côté fédéral, la réserve d'électricité, destinée à sécuriser l'approvisionnement hivernal, passe de 0,41 à 0,17 centime selon Lausanne, et les services système de 0,27 à 0,19 centime. Les « coûts solidaires » montent en revanche de 0,05 à 0,19 centime. Yverdon-les-Bains indique 0,19 centime pour la réserve : les deux communes ne donnent pas le même chiffre, et nous ne tranchons pas. Le tarif de mesure, introduit en 2026, reste à 7,50 francs par mois hors taxe pour un compteur basse tension.",
+      "Ce que ça change concrètement : à Lausanne, rien de spectaculaire. TVA de 8,1 % comprise, le tarif nativa Simple s'établit à 24,47 centimes par kWh, hors redevances. Avec le profil Duo, le kWh coûte 26,55 centimes en heures pleines (du lundi au vendredi, de 8 h à 22 h) et 19,32 centimes en heures creuses. Pour qui peut déplacer sa consommation, lave-linge ou recharge d'une voiture électrique, cet écart de plus de 7 centimes pèse davantage que la baisse annoncée.",
+      "Les entreprises lausannoises voient des évolutions plus contrastées du tarif intégré : +0,3 % pour PRO 30, -0,2 % pour PRO 400, -0,4 % pour PRO 600, -1,2 % pour PRO 1000 et -3,0 % pour la moyenne tension. Plus la consommation est élevée, plus la baisse est marquée.",
+      "À Yverdon-les-Bains, la tendance est plus favorable. Dans son communiqué du 25 août 2026, la commune annonce -4,4 % en moyenne pour les ménages et -3,8 % pour les PME, TTC. L'énergie recule de 0,66 centime par kWh (-4,2 %) et l'acheminement de 0,64 centime (-4,4 %). Un ménage de 1600 kWh par an, soit la moitié des foyers yverdonnois selon la commune, économiserait environ 2,40 francs par mois ; une PME de 8000 kWh, environ 9,30 francs. La commune cite l'optimisation de ses coûts d'approvisionnement et une baisse du taux de rémunération des investissements dans le réseau. L'énergie injectée, par exemple par des panneaux solaires, reste reprise aux tarifs 2026.",
+      "Pour le chauffage, la Ville de Lausanne annonce des tarifs inchangés pour le chauffage à distance et le gaz durant l'hiver 2026-2027. Le réseau de chaleur alimente plus de 1500 bâtiments et vise 75 % des besoins de la ville d'ici 2050, selon l'annonce relayée par l'agence ATS.",
+      "Prochaine étape : les tarifs sont valables dès le 1er janvier 2027. Les factures du début d'année, puis le décompte annuel, montreront l'effet réel sur chaque ménage. La question pour les prochaines années sera de savoir si les marchés de gros restent orientés à la baisse et si le rattrapage des coûts de réseau se poursuit.",
+      "À retenir : une baisse de l'énergie n'est pas une baisse de la facture tant que le réseau coûte plus cher. Le levier le plus concret pour les abonnés reste le choix de la formule et des horaires de consommation."
+    ],
+    "sources": [
+      {
+        "name": "Ville de Lausanne – Tarifs de l'électricité 2027",
+        "url": "https://www.lausanne.ch/dam/jcr:1fb8b4b1-cc5c-4ea5-ad94-ec3c978dd9dc/tarifs-electricite-particuliers-et-professionnels-2027.pdf"
+      },
+      {
+        "name": "Ville de Lausanne – Communication sur la modification des tarifs d'électricité 2027",
+        "url": "https://www.lausanne.ch/dam/jcr:dd75382a-6c2c-4f4e-b827-4210ca5c782f/modification-tarifs-elec-2027.pdf"
+      },
+      {
+        "name": "Ville d'Yverdon-les-Bains – Baisse des tarifs de l'électricité pour 2027",
+        "url": "https://www.yverdon-les-bains.ch/fileadmin/user_upload/CP_tarifs_electricite.pdf"
+      },
+      {
+        "name": "La Télé (ATS) – Lausanne : stabilité des prix de l'électricité et du gaz",
+        "url": "https://latele.ch/articles/lausanne-stabilite-des-prix-de-l-electricite-et-du-gaz"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "chart"
+  },
+  {
     "slug": "votations-29-novembre-2026-resultats-vaud-tva-avs-55-2-feux-d-artifice-59-8-couples-maries-materiel-de-guerre-54-3",
     "title": "Votations du 29 novembre : non à la TVA pour l'AVS, oui aux feux d'artifice limités, Vaud serré sur les armes",
     "category": "Société",
