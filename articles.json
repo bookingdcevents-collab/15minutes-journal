@@ -18,10 +18,11 @@
       "Pour les pendulaires de la région lausannoise, de Morges ou de Cossonay qui dépendent de la voiture, la baisse allège un peu le budget mensuel, après un automne où le litre a longtemps dépassé les 2 francs. Rien ne garantit toutefois qu'elle durera : le marché reste sensible aux tensions internationales, et les prix peuvent remonter aussi vite qu'ils ont reculé.",
       "Un écart parfois important d'une station à l'autre",
       "Le prix moyen ne dit pas tout. Le TCS a relevé des différences de plus de 30 centimes par litre entre des stations voisines. Dans son analyse des relevés de 2025, le club a mesuré un écart moyen de 1,52 franc à Brügg (BE) à 2,37 francs dans un parking du centre de Zurich pour le sans plomb 95. Les stations situées sur les autoroutes sont généralement plus chères que celles de la périphérie.",
-      "C'est là que les comparateurs de prix prennent tout leur sens. Le TCS propose le sien, alimenté par les contributions des automobilistes. D'autres applications, comme Pleeno, permettent elles aussi de consulter les stations les moins chères autour de soi avant de faire le plein. Avec un écart de 10 ou 20 centimes par litre, le gain peut atteindre 5 à 10 francs sur un plein de 50 litres. Il faut cependant mettre ce gain en regard du détour nécessaire : rouler quelques kilomètres de plus pour économiser quelques francs n'est rentable que si la station est proche de l'itinéraire habituel.",
-      "Un point de vigilance : les prix affichés dans ces outils reposent en grande partie sur des déclarations d'utilisateurs. Ils peuvent donc être légèrement en retard sur le prix réel à la pompe, et le TCS précise lui-même que ses moyennes peuvent bouger de quelques centimes peu après une mise à jour.",
+      "C'est là que les comparateurs de prix prennent tout leur sens. Le TCS propose le sien, alimenté par les contributions des automobilistes. Pleeno, application gratuite disponible sur iPhone et Android, compare aussi les prix de l'essence et du diesel dans plus de 3 500 stations suisses, avec une carte des prix, un radar qui analyse les stations dans un rayon de 5 à 80 kilomètres, un planificateur de trajet et des alertes de prix. Avec un écart de 10 ou 20 centimes par litre, le gain peut atteindre 5 à 10 francs sur un plein de 50 litres. Il faut cependant mettre ce gain en regard du détour nécessaire : rouler quelques kilomètres de plus pour économiser quelques francs n'est rentable que si la station est proche de l'itinéraire habituel.",
+      "Un point de vigilance : les prix affichés dans ces outils reposent en partie sur des déclarations d'utilisateurs, et Pleeno indique elle-même que ses prix sont indicatifs, le prix affiché à la pompe faisant foi. Ils peuvent donc être légèrement en retard sur le prix réel à la pompe, et le TCS précise lui-même que ses moyennes peuvent bouger de quelques centimes peu après une mise à jour.",
       "La suite",
-      "Le TCS actualise ses moyennes plusieurs fois par mois. Les prochains relevés de décembre diront si la baisse de novembre se prolonge ou si les prix se stabilisent. À l'approche des vacances de fin d'année, une remontée des cours du pétrole se répercuterait rapidement sur les prix à la pompe."
+      "Le TCS actualise ses moyennes plusieurs fois par mois. Les prochains relevés de décembre diront si la baisse de novembre se prolonge ou si les prix se stabilisent. À l'approche des vacances de fin d'année, une remontée des cours du pétrole se répercuterait rapidement sur les prix à la pompe.",
+      "Pour en savoir plus : Pleeno, application gratuite pour comparer les prix de l'essence en Suisse — https://pleeno.ch/"
     ],
     "sources": [
       {
@@ -43,6 +44,10 @@
       {
         "name": "TCS – Analyse du radar des prix 2025 (21.01.2026)",
         "url": "https://www.tcs.ch/fr/le-tcs/presse/communiques-de-presse-2026/cher-sur-l-autoroute-meilleur-march-en-p-riph-rie-grande-analyse-du-radar-des-prix-des-carburants-du-tcs.php"
+      },
+      {
+        "name": "Pleeno – application de comparaison des prix de l'essence",
+        "url": "https://pleeno.ch/"
       }
     ],
     "author": "Mauricio Montero",
