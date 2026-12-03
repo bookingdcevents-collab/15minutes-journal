@@ -191,4 +191,13 @@ def scene(motif, color):
             p.ell(x-8, y-8, x+8, y+8, p.white)
         p.line([(40 + i*46, 120 + 28*math.sin(i*.6)) for i in range(21)], p.soft, 3)
         for x in (200, 760): person(p, x, g+30, 110, p.light)
+    elif motif == "mountain":
+        p.ell(790, 60, 900, 170, p.white)
+        p.poly([(0, g), (260, 170), (520, g)], p.mid)
+        p.poly([(480, g), (750, 210), (1000, g)], p.mid)
+        p.poly([(200, g), (500, 90), (800, g)], p.light)
+        p.poly([(500, 90), (427, 190), (470, 175), (505, 215), (545, 180), (575, 193)], p.white)
+        p.rect(0, g-20, W, g, p.white)
+        for x, hh in ((70, 150), (140, 100), (860, 120), (935, 160)):
+            p.poly([(x-40, g-15), (x, g-hh), (x+40, g-15)], p.dark)
     return p.out()
