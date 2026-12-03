@@ -200,4 +200,17 @@ def scene(motif, color):
         p.rect(0, g-20, W, g, p.white)
         for x, hh in ((70, 150), (140, 100), (860, 120), (935, 160)):
             p.poly([(x-40, g-15), (x, g-hh), (x+40, g-15)], p.dark)
+    elif motif == "velo":
+        building(p, 90, g-40, 220, 230, p.mid, wf=p.light)
+        building(p, 690, g-40, 240, 270, p.mid, wf=p.light)
+        p.rect(0, g-40, W, g, p.mid)
+        for cx in (350, 650):
+            p.ell(cx-105, g-170, cx+105, g+40, p.white); p.ell(cx-85, g-150, cx+85, g+20, p.dark)
+            p.ell(cx-14, g-79, cx+14, g-51, p.white)
+        p.line([(350, g-65), (430, g-215), (590, g-215), (500, g-65), (350, g-65)], p.white, 12)
+        p.line([(430, g-215), (500, g-65)], p.white, 12)
+        p.line([(590, g-215), (650, g-65)], p.white, 12)
+        p.line([(590, g-215), (575, g-265), (625, g-270)], p.white, 10)
+        p.line([(430, g-215), (420, g-245)], p.white, 10); p.rect(385, g-258, 455, g-240, p.white, r=8)
+        p.ell(455, 60, 545, 150, p.white); p.text((500, 105), "P", 60, p.dark)
     return p.out()
