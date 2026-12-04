@@ -200,6 +200,20 @@ def scene(motif, color):
         p.rect(0, g-20, W, g, p.white)
         for x, hh in ((70, 150), (140, 100), (860, 120), (935, 160)):
             p.poly([(x-40, g-15), (x, g-hh), (x+40, g-15)], p.dark)
+    elif motif == "festival":
+        p.ell(820, 50, 910, 140, p.white)
+        p.rect(240, 130, 760, 160, p.white, r=6)
+        for x in (260, 740): p.rect(x-10, 160, x+10, g-90, p.white)
+        for i in range(6):
+            x = 300 + i*80
+            p.poly([(x, 170), (x-55, g-90), (x+55, g-90)], p.soft[:3] + (60,))
+            p.ell(x-12, 155, x+12, 179, p.light)
+        p.rect(220, g-90, 780, g-30, p.mid)
+        person(p, 500, g-90, 150, p.white, arm_up=True)
+        for x in (80, 860):
+            p.poly([(x-60, g), (x+20, g-170), (x+100, g)], p.light)
+        for i in range(12):
+            person(p, 60 + i*80, g+40, 110 + (i*37 % 35), [p.white, p.light, p.mid][i % 3], arm_up=(i % 3 == 0))
     elif motif == "velo":
         building(p, 90, g-40, 220, 230, p.mid, wf=p.light)
         building(p, 690, g-40, 240, 270, p.mid, wf=p.light)
