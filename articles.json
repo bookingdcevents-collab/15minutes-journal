@@ -1,5 +1,54 @@
 [
  {
+  "slug": "epic-hopitaux-vaudois-chuv-referendum-echec-dossier-patient-207-6-millions",
+  "title": "Hôpitaux vaudois : le référendum contre le logiciel américain Epic échoue, la voie est libre au CHUV",
+  "category": "Société",
+  "date": "2026-12-05",
+  "summary": "Avec 3500 signatures sur les 12 000 requises, les opposants n'obtiendront pas de vote populaire. Le futur dossier patient informatisé du CHUV et de onze hôpitaux, devisé à 207,6 millions de francs, peut avancer.",
+  "body": [
+   "Les Vaudois ne voteront pas sur Epic. Le référendum contre ce logiciel américain, choisi pour remplacer le dossier patient informatisé du CHUV et de onze autres hôpitaux du canton, a échoué. Selon Keystone-ATS, qui l'annonçait vendredi 4 décembre, le comité n'a récolté que 3500 signatures sur les 12 000 nécessaires. Le délai de récolte courait jusqu'à ce 5 décembre. « Le temps a manqué », reconnaissent les opposants.",
+   "De quoi parle-t-on ? Le dossier patient informatisé, ou DPI, est l'outil de travail des soignants : c'est là qu'est documentée et suivie la prise en charge à l'hôpital. Il ne faut pas le confondre avec le dossier électronique du patient (DEP), un dispositif distinct.",
+   "Pourquoi changer ? L'actuel système, Soarian, équipe le CHUV et les hôpitaux partenaires depuis 2009. Selon l'exposé des motifs du Conseil d'État, son éditeur, Oracle, a annoncé la fin du support et de la maintenance à l'horizon 2027. Le document signale aussi qu'un composant dont Soarian dépend, le navigateur Internet Explorer, doit disparaître en 2029, ce qui rendrait le système inutilisable. Il juge en outre l'outil inadapté aux urgences, aux soins intensifs et aux blocs opératoires.",
+   "Un appel d'offres a été lancé en septembre 2024 et le marché attribué à Epic le 20 novembre 2025, sous réserve de l'accord des députés. La procédure avait été contestée par l'éditeur genevois Kheops, dont les recours ont été rejetés, rapporte le site spécialisé ICTjournal.",
+   "Au Grand Conseil, le débat a été long. L'entrée en matière a été acceptée fin août. Le 22 septembre, les quatre décrets ont passé la rampe avec environ 80 voix contre une trentaine, selon Keystone-ATS.",
+   "L'investissement atteint 207,6 millions de francs. Dans le projet présenté en février, il se répartissait entre un crédit de 104,5 millions pour le CHUV, des garanties d'emprunt allant jusqu'à 53,1 millions pour les hôpitaux partenaires et 50 millions pour l'équipe de projet. Les députés ont ensuite revu le montage : l'État met 63 millions de plus, sans que le total change. À cela s'ajoutera le fonctionnement, estimé à environ 23 millions par an.",
+   "Qu'est-ce que cela change pour les patients ? Rien dans l'immédiat. À terme, le gouvernement promet une meilleure qualité et une meilleure sécurité des soins, des parcours mieux coordonnés, moins de saisies répétées pour le personnel et moins d'examens ou de traitements faits à double grâce au partage des informations. Ce sont des objectifs annoncés, qui devront se vérifier une fois l'outil en service.",
+   "Tous les hôpitaux du canton ne sont pas concernés. Dans la région, un point mérite l'attention : l'Ensemble hospitalier de la Côte (EHC), qui exploite notamment l'hôpital de Morges, ne participe pas à ce projet.",
+   "Le cœur de la dispute, ce sont les données. Les partisans d'Epic affirment qu'elles seront hébergées en Suisse et soumises au droit helvétique. Les opposants répondent que le Cloud Act, une loi américaine, pourrait contraindre une entreprise des États-Unis à livrer des données qu'elle contrôle, même stockées ici. Ils redoutent aussi une dépendance financière et technologique durable, et regrettent qu'aucune solution locale n'ait été retenue. Le comité réunissait notamment des députés de l'UDC, du POP et des Vert'libéraux.",
+   "Et la solution développée aux Hôpitaux universitaires de Genève ? Dans une réponse à un député résumée par ICTjournal, le Conseil d'État explique avoir privilégié un système intégré et rapide à déployer. Il précise que les HUG n'avaient pas déposé d'offre et qu'aucune comparaison fonctionnelle détaillée des deux logiciels n'a été menée. Les défenseurs d'Epic soulignent aussi qu'il est déjà utilisé à Zurich, Berne et Lucerne.",
+   "Le Parlement a tout de même ajouté des garde-fous, toujours selon ICTjournal : respect des recommandations fédérales sur le stockage souverain, présence d'un juriste spécialisé en protection des données dans la gouvernance et audit externe chaque année.",
+   "La suite ? Le gouvernement évoquait un déploiement en deux à trois ans, un calendrier serré au vu de la fin annoncée du support de Soarian. Quant aux opposants, ils ne rangent pas leurs arguments : ils veulent élargir le débat à la dépendance envers des géants comme Google ou Microsoft, renforcer le cadre légal sur la souveraineté numérique et alerter les autres cantons."
+  ],
+  "sources": [
+   {
+    "name": "État de Vaud – communiqué du 12 février 2026 sur le nouveau dossier patient informatisé",
+    "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/demarrage-des-travaux-pour-un-nouveau-dossier-patient-informatise-dpi-vd"
+   },
+   {
+    "name": "Conseil d'État vaudois – exposé des motifs 26_LEG_9 (février 2026)",
+    "url": "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2022-2027/26_LEG_9_TexteCE.pdf"
+   },
+   {
+    "name": "LFM / Keystone-ATS – échec du référendum anti-Epic (4 décembre 2026)",
+    "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/dossier-patient-informatise-echec-du-referendum-anti-epic/"
+   },
+   {
+    "name": "La Télé / Keystone-ATS – le vote final du Grand Conseil (22 septembre 2026)",
+    "url": "https://latele.ch/articles/hopitaux-vaudois-le-grand-conseil-valide-le-choix-du-logiciel-epic"
+   },
+   {
+    "name": "ICTjournal – référendum, historique et débats sur Epic",
+    "url": "https://www.ictjournal.ch/news/2026-10-30/un-referendum-lance-contre-le-choix-depic-dans-les-hopitaux-vaudois-update"
+   },
+   {
+    "name": "Medinside – l'entrée en matière et les établissements non participants",
+    "url": "https://www.medinside.ch/fr/epic-le-grand-conseil-vaudois-decide-dentrer-en-matiere-20260826"
+   }
+  ],
+  "author": "Mauricio Montero",
+  "motif": "parliament"
+ },
+ {
   "slug": "mobilis-nouveaux-tarifs-13-decembre-2026-lausanne-morges-cossonay-billets-abonnements",
   "title": "Transports publics : le 13 décembre, le billet lausannois grimpe à 4,10 francs, la carte journalière baisse",
   "category": "Mobilité",
