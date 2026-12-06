@@ -1,430 +1,469 @@
 [
- {
-  "slug": "epic-hopitaux-vaudois-chuv-referendum-echec-dossier-patient-207-6-millions",
-  "title": "Hôpitaux vaudois : le référendum contre le logiciel américain Epic échoue, la voie est libre au CHUV",
-  "category": "Société",
-  "date": "2026-12-05",
-  "summary": "Avec 3500 signatures sur les 12 000 requises, les opposants n'obtiendront pas de vote populaire. Le futur dossier patient informatisé du CHUV et de onze hôpitaux, devisé à 207,6 millions de francs, peut avancer.",
-  "body": [
-   "Les Vaudois ne voteront pas sur Epic. Le référendum contre ce logiciel américain, choisi pour remplacer le dossier patient informatisé du CHUV et de onze autres hôpitaux du canton, a échoué. Selon Keystone-ATS, qui l'annonçait vendredi 4 décembre, le comité n'a récolté que 3500 signatures sur les 12 000 nécessaires. Le délai de récolte courait jusqu'à ce 5 décembre. « Le temps a manqué », reconnaissent les opposants.",
-   "De quoi parle-t-on ? Le dossier patient informatisé, ou DPI, est l'outil de travail des soignants : c'est là qu'est documentée et suivie la prise en charge à l'hôpital. Il ne faut pas le confondre avec le dossier électronique du patient (DEP), un dispositif distinct.",
-   "Pourquoi changer ? L'actuel système, Soarian, équipe le CHUV et les hôpitaux partenaires depuis 2009. Selon l'exposé des motifs du Conseil d'État, son éditeur, Oracle, a annoncé la fin du support et de la maintenance à l'horizon 2027. Le document signale aussi qu'un composant dont Soarian dépend, le navigateur Internet Explorer, doit disparaître en 2029, ce qui rendrait le système inutilisable. Il juge en outre l'outil inadapté aux urgences, aux soins intensifs et aux blocs opératoires.",
-   "Un appel d'offres a été lancé en septembre 2024 et le marché attribué à Epic le 20 novembre 2025, sous réserve de l'accord des députés. La procédure avait été contestée par l'éditeur genevois Kheops, dont les recours ont été rejetés, rapporte le site spécialisé ICTjournal.",
-   "Au Grand Conseil, le débat a été long. L'entrée en matière a été acceptée fin août. Le 22 septembre, les quatre décrets ont passé la rampe avec environ 80 voix contre une trentaine, selon Keystone-ATS.",
-   "L'investissement atteint 207,6 millions de francs. Dans le projet présenté en février, il se répartissait entre un crédit de 104,5 millions pour le CHUV, des garanties d'emprunt allant jusqu'à 53,1 millions pour les hôpitaux partenaires et 50 millions pour l'équipe de projet. Les députés ont ensuite revu le montage : l'État met 63 millions de plus, sans que le total change. À cela s'ajoutera le fonctionnement, estimé à environ 23 millions par an.",
-   "Qu'est-ce que cela change pour les patients ? Rien dans l'immédiat. À terme, le gouvernement promet une meilleure qualité et une meilleure sécurité des soins, des parcours mieux coordonnés, moins de saisies répétées pour le personnel et moins d'examens ou de traitements faits à double grâce au partage des informations. Ce sont des objectifs annoncés, qui devront se vérifier une fois l'outil en service.",
-   "Tous les hôpitaux du canton ne sont pas concernés. Dans la région, un point mérite l'attention : l'Ensemble hospitalier de la Côte (EHC), qui exploite notamment l'hôpital de Morges, ne participe pas à ce projet.",
-   "Le cœur de la dispute, ce sont les données. Les partisans d'Epic affirment qu'elles seront hébergées en Suisse et soumises au droit helvétique. Les opposants répondent que le Cloud Act, une loi américaine, pourrait contraindre une entreprise des États-Unis à livrer des données qu'elle contrôle, même stockées ici. Ils redoutent aussi une dépendance financière et technologique durable, et regrettent qu'aucune solution locale n'ait été retenue. Le comité réunissait notamment des députés de l'UDC, du POP et des Vert'libéraux.",
-   "Et la solution développée aux Hôpitaux universitaires de Genève ? Dans une réponse à un député résumée par ICTjournal, le Conseil d'État explique avoir privilégié un système intégré et rapide à déployer. Il précise que les HUG n'avaient pas déposé d'offre et qu'aucune comparaison fonctionnelle détaillée des deux logiciels n'a été menée. Les défenseurs d'Epic soulignent aussi qu'il est déjà utilisé à Zurich, Berne et Lucerne.",
-   "Le Parlement a tout de même ajouté des garde-fous, toujours selon ICTjournal : respect des recommandations fédérales sur le stockage souverain, présence d'un juriste spécialisé en protection des données dans la gouvernance et audit externe chaque année.",
-   "La suite ? Le gouvernement évoquait un déploiement en deux à trois ans, un calendrier serré au vu de la fin annoncée du support de Soarian. Quant aux opposants, ils ne rangent pas leurs arguments : ils veulent élargir le débat à la dépendance envers des géants comme Google ou Microsoft, renforcer le cadre légal sur la souveraineté numérique et alerter les autres cantons."
-  ],
-  "sources": [
-   {
-    "name": "État de Vaud – communiqué du 12 février 2026 sur le nouveau dossier patient informatisé",
-    "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/demarrage-des-travaux-pour-un-nouveau-dossier-patient-informatise-dpi-vd"
-   },
-   {
-    "name": "Conseil d'État vaudois – exposé des motifs 26_LEG_9 (février 2026)",
-    "url": "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2022-2027/26_LEG_9_TexteCE.pdf"
-   },
-   {
-    "name": "LFM / Keystone-ATS – échec du référendum anti-Epic (4 décembre 2026)",
-    "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/dossier-patient-informatise-echec-du-referendum-anti-epic/"
-   },
-   {
-    "name": "La Télé / Keystone-ATS – le vote final du Grand Conseil (22 septembre 2026)",
-    "url": "https://latele.ch/articles/hopitaux-vaudois-le-grand-conseil-valide-le-choix-du-logiciel-epic"
-   },
-   {
-    "name": "ICTjournal – référendum, historique et débats sur Epic",
-    "url": "https://www.ictjournal.ch/news/2026-10-30/un-referendum-lance-contre-le-choix-depic-dans-les-hopitaux-vaudois-update"
-   },
-   {
-    "name": "Medinside – l'entrée en matière et les établissements non participants",
-    "url": "https://www.medinside.ch/fr/epic-le-grand-conseil-vaudois-decide-dentrer-en-matiere-20260826"
-   }
-  ],
-  "author": "Mauricio Montero",
-  "motif": "parliament"
- },
- {
-  "slug": "mobilis-nouveaux-tarifs-13-decembre-2026-lausanne-morges-cossonay-billets-abonnements",
-  "title": "Transports publics : le 13 décembre, le billet lausannois grimpe à 4,10 francs, la carte journalière baisse",
-  "category": "Mobilité",
-  "date": "2026-12-05",
-  "summary": "Dans huit jours, la grille Mobilis change à Lausanne, Morges et dans tout le canton. Billets en hausse, certaines cartes journalières en baisse, abonnements trois zones inchangés : le point pour choisir le bon titre.",
-  "body": [
-   "Vingt centimes de plus à chaque trajet, mais une journée entière parfois moins chère : dès le dimanche 13 décembre 2026, les transports publics vaudois changent de tarifs. La communauté tarifaire Mobilis annonce une hausse moyenne de 3,9 %. Derrière cette moyenne, les écarts sont nets d'un titre à l'autre.",
-   "Billets : la hausse à chaque trajet",
-   "À Lausanne, un trajet dans le Grand Lausanne, c'est-à-dire les zones 11 et 12, est facturé au tarif de deux zones. En 2e classe, le billet plein tarif passe de 3,90 à 4,10 francs, soit environ 5 % de plus. Le billet réduit, destiné notamment aux détenteurs du demi-tarif et aux enfants de 6 à 15 ans, grimpe de 2,40 à 2,70 francs : 12,5 % d'un coup.",
-   "En ville de Morges, qui tient dans la seule zone 30, le billet d'une zone passe de 3,20 à 3,40 francs, et de 2,40 à 2,50 francs au tarif réduit. Pour trois zones, il monte de 5,80 à 6 francs. La nouvelle grille mentionne aussi un billet « court parcours », limité à trois arrêts à Lausanne et Morges, à 2,40 francs.",
-   "La carte journalière, le bon calcul",
-   "C'est la bonne surprise. Pour deux zones, la carte journalière plein tarif en 2e classe recule de 9,80 à 9,50 francs, et sa version réduite de 6,90 à 6,30 francs. Pour une zone, elle passe de 9,20 à 8,50 francs.",
-   "Concrètement, à Lausanne, un aller-retour avec deux billets coûtera 8,20 francs au plein tarif : cela reste moins cher que la carte. Dès le troisième billet, soit 12,30 francs au total, la journalière à 9,50 francs l'emporte. Attention, la baisse n'est pas générale : pour trois zones au plein tarif, elle passe de 11,60 à 12 francs.",
-   "Abonnements : tout dépend du nombre de zones",
-   "Pour un adulte voyageant en 2e classe sur deux zones, dont le Grand Lausanne, l'abonnement mensuel passe de 78 à 81 francs et l'annuel de 702 à 729 francs. La version junior annuelle monte de 495 à 513 francs.",
-   "Sur une zone, comme en ville de Morges, l'annuel adulte passe de 639 à 666 francs et l'annuel junior de 450 à 468 francs.",
-   "En revanche, les abonnements adultes de trois et quatre zones ne bougent pas : l'annuel reste respectivement à 1008 et 1305 francs en 2e classe. Sur cinq zones, il passe de 1539 à 1575 francs.",
-   "Repère utile : l'abonnement annuel coûte l'équivalent de neuf abonnements mensuels. Si vous en achetez davantage sur douze mois, l'annuel mérite un calcul.",
-   "Pourquoi les prix montent",
-   "La hausse avait été annoncée le 31 mars, en même temps que celle de la branche à l'échelle suisse. Les quinze entreprises membres de Mobilis invoquent des coûts d'exploitation en nette progression, notamment pour l'énergie, l'entretien et l'amortissement des infrastructures, dans un contexte financier serré. Elles soulignent aussi que l'offre s'est fortement étoffée en dix ans, avec davantage de RER Vaud et des réseaux urbains et régionaux plus denses. Selon la communauté, ses prix n'ont été adaptés que deux fois durant cette période.",
-   "Au niveau national, le Surveillant des prix a obtenu en août un compromis avec l'Alliance SwissPass et les CFF : la hausse moyenne des titres du Service direct, annoncée à 3,9 %, a été ramenée à 3,6 %. L'effort porte sur l'abonnement général : l'AG adulte de 2e classe coûtera 4095 francs, soit 100 francs de plus au lieu des 200 prévus. Les CFF doivent en outre proposer en 2027 des billets dégriffés pour au moins 90 millions de francs de rabais. Ce taux national ne doit pas être confondu avec la grille Mobilis.",
-   "Aides lausannoises à vérifier",
-   "La Ville de Lausanne subventionne l'abonnement annuel Mobilis des zones 11 et 12 pour certains habitants : personnes retraitées, bénéficiaires de prestations complémentaires AVS ou AI, jeunes en formation postobligatoire jusqu'à 24 ans. Selon la catégorie, l'aide couvre la moitié du prix ou davantage, une contribution restant à charge. La demande de bon de réduction peut se faire en ligne.",
-   "Avant le 13 décembre",
-   "Les prix actuels s'appliquent jusqu'au samedi 12 décembre inclus. Les pages tarifaires consultées ne précisent pas le sort d'un titre ou d'un renouvellement acheté à l'avance : avant d'anticiper un achat, posez la question à un guichet. Vérifiez aussi vos zones sur le plan Mobilis. Cossonay et Penthalaz, par exemple, se trouvent dans des zones différentes, et le funiculaire qui les relie demande un billet de deux zones.",
-   "Le 13 décembre est aussi la date du changement d'horaire et de la mise en service du tram entre Renens et le Flon : deux bonnes raisons de revoir ses habitudes avant la reprise de lundi."
-  ],
-  "sources": [
-   {
-    "name": "Mobilis Vaud – Grille tarifaire dès le 13 décembre 2026",
-    "url": "https://www.mobilis-vaud.ch/wp-content/uploads/2021/08/Grille-tarifaire-H27-13-decembre-2026.pdf"
-   },
-   {
-    "name": "Mobilis Vaud – Tarifs valables jusqu'au 12 décembre 2026",
-    "url": "https://www.mobilis-vaud.ch/tarifs/"
-   },
-   {
-    "name": "Mobilis Vaud – Règlement tarifaire T651.22 (zones du Grand Lausanne)",
-    "url": "https://www.mobilis-vaud.ch/wp-content/uploads/2021/08/T651.22_15.12.2024.pdf"
-   },
-   {
-    "name": "MBC – Zones Mobilis à Morges et Cossonay",
-    "url": "https://www.mbc.ch/mobilis"
-   },
-   {
-    "name": "LFM / Keystone-ATS – Mobilis augmente aussi ses prix",
-    "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/transports-publics-vaudois-mobilis-augmente-aussi-ses-prix/"
-   },
-   {
-    "name": "Confédération – Accord sur les mesures tarifaires de décembre 2026",
-    "url": "https://www.admin.ch/fr/newnsb/AU8_APWrkLN5RPPMOlCGk"
-   },
-   {
-    "name": "Ville de Lausanne – Subvention pour les transports publics",
-    "url": "https://www.lausanne.ch/officiel/administration/sport-et-cohesion-sociale/inclusion-et-actions-sociales-de-proximite/subventions-mobilite/subvention-transports-publics.html"
-   }
-  ],
-  "author": "Jean-François Rossel",
-  "motif": "tram"
- },
- {
-  "slug": "subsides-assurance-maladie-vaud-2027-limite-fortune-130000-260000-francs-demande",
-  "title": "Primes maladie : dès janvier, trop d'épargne fera perdre le subside aux Vaudois",
-  "category": "Société",
-  "date": "2026-12-05",
-  "summary": "Dès le 1er janvier 2027, une fortune mobilière supérieure à 130 000 francs (personne seule) ou 260 000 francs (couple) exclut du subside vaudois. Qui est concerné, comment l'aide se calcule et quand déposer sa demande.",
-  "body": [
-   "Un compte épargne bien garni pourra bientôt fermer la porte du subside, même avec un revenu modeste. Dès le 1er janvier 2027, le canton de Vaud refuse l'aide au paiement des primes d'assurance-maladie aux ménages dont la fortune mobilière dépasse un plafond : 130 000 francs pour une personne seule ou une famille monoparentale, 260 000 francs pour un couple, avec ou sans enfants.",
-   "La règle figure dans la notice 2027 de l'Office vaudois de l'assurance-maladie (OVAM) et dans l'arrêté sur les subsides, adopté par le Conseil d'État le 7 octobre. Au-delà du seuil, c'est tout le ménage qui est écarté.",
-   "Ce qui compte comme fortune",
-   "La fortune « mobilière » ne se limite pas aux comptes bancaires et postaux. L'arrêté vise aussi les titres et autres placements, les billets et métaux précieux, les véhicules, les chevaux, les collections, les bijoux, les bateaux, les tableaux et les « autres fortunes » inscrites dans la décision de taxation. Les jeunes adultes en formation, au sens de la réglementation, ne comptent pas comme des adultes pour fixer le plafond.",
-   "Passer sous la limite ne signifie pas que la fortune est ignorée. Au-delà d'une franchise de 60 000 francs pour une personne seule, ou 120 000 francs pour un couple, un quinzième de la fortune s'ajoute au revenu pris en compte. Pour le logement principal, une franchise particulière allant jusqu'à 300 000 francs s'applique.",
-   "Un contexte de primes en hausse",
-   "Le changement arrive alors que la facture grimpe encore. Les primes vaudoises augmentent en moyenne de 3,5 % en 2027, a annoncé le canton fin septembre. Il évoque la hausse des coûts des prestations, les nouveaux médicaments et traitements ainsi que le vieillissement de la population.",
-   "Les subsides pèsent lourd dans le quotidien : à fin août 2026, un peu plus de 310 000 personnes en bénéficiaient, soit environ 37 % des assurés du canton. Le Conseil d'État présente ce système comme un moyen de protéger le pouvoir d'achat de nombreux ménages, classe moyenne comprise.",
-   "Deux aides différentes",
-   "Le subside ordinaire dépend du « revenu déterminant », un montant calculé à partir de la taxation, avec des ajouts et des déductions. Ce n'est donc pas votre salaire brut. Cette aide s'arrête au-delà de 50 000 francs pour une personne seule de 26 ans ou plus, de 69 000 francs pour un ménage avec enfants à charge et de 72 500 francs pour un couple sans enfant. Pour une personne seule de 26 ans ou plus, elle atteint au maximum 331 francs par mois.",
-   "S'y ajoute le subside spécifique, lorsque les primes dépassent 10 % du revenu déterminant, après l'aide ordinaire. Attention : le calcul retient au maximum une prime de référence, pas forcément la prime réellement facturée.",
-   "La notice donne l'exemple d'une famille lausannoise de quatre personnes, avec un revenu déterminant de 76 000 francs et 18 600 francs de primes annuelles. Le canton n'en retient que 17 400 francs. La famille reçoit 3312 francs de subside ordinaire et 6488 francs de subside spécifique, soit 9800 francs au total. Il lui reste 8800 francs à payer sur l'année.",
-   "Ce que ça change dans la région",
-   "Les primes de référence varient selon la région. Lausanne, l'Ouest lausannois et La Côte sont en région 1 ; Cossonay et le Gros-de-Vaud en région 2. Pour une personne seule d'au moins 26 ans, dans la tranche de revenu la plus basse prévue pour ce calcul, la référence est de 580 francs par mois en région 1, contre 543 francs en région 2. La notice ne nomme pas Morges : vérifiez votre région auprès de l'agence d'assurances sociales.",
-   "Si vous êtes proche des plafonds, reprenez votre dernière décision de taxation et additionnez les éléments de fortune mobilière. Autre condition à connaître : le subside peut être refusé à une personne seule qui choisit de travailler à moins de 80 %, ou à un couple sans enfant, ou avec des enfants de 15 ans et plus, qui choisit de travailler à moins de 160 % au total.",
-   "Les dates à retenir",
-   "Pour une nouvelle demande, le droit commence le premier jour du deuxième mois qui suit le dépôt. Un dossier déposé en décembre ouvre donc, s'il est accepté, un droit dès le 1er février 2027 ; en janvier, dès le 1er mars. Chaque mois d'attente peut coûter cher. Les bénéficiaires du revenu d'insertion ou des prestations complémentaires AVS/AI suivent une règle différente.",
-   "La demande se fait en ligne sur vd.ch/ovam ou auprès de l'agence d'assurances sociales de votre région, qui aide gratuitement. Le canton met d'ailleurs en garde contre des services payants frauduleux.",
-   "Vous touchez déjà un subside ? Tout changement de revenu, de fortune ou de composition du ménage doit être signalé sans retard. À défaut, le canton peut réclamer les montants perçus à tort."
-  ],
-  "sources": [
-   {
-    "name": "État de Vaud (OVAM) – Notice explicative « Les subsides 2027 »",
-    "url": "https://www.vd.ch/fileadmin/user_upload/themes/social/Prestations__assurance_et_soutien/Assurance_maladie/Subside/Notice_explicative_2027.pdf"
-   },
-   {
-    "name": "État de Vaud – Arrêté concernant les subsides 2027",
-    "url": "https://www.vd.ch/fileadmin/user_upload/themes/social/Prestations__assurance_et_soutien/Assurance_maladie/Subside/Arr%C3%AAt%C3%A9_subsides_2027_-_publi%C3%A9.pdf"
-   },
-   {
-    "name": "État de Vaud – Séance du Conseil d'État du 7 octobre 2026",
-    "url": "https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/seance/1033002"
-   },
-   {
-    "name": "État de Vaud – Primes d'assurance-maladie 2027",
-    "url": "https://www.vd.ch/actualites/actualite/news/26662-les-primes-dassurance-maladie-vont-augmenter-de-35-en-moyenne-en-2027"
-   }
-  ],
-  "author": "Mauricio Montero",
-  "motif": "chart"
- },
- {
-  "slug": "festivals-vaudois-etude-110-millions-retombees-paleo-montreux-jazz-fete-tulipe-morges",
-  "title": "Paléo, Montreux Jazz, Tulipe de Morges : ce que neuf festivals rapportent vraiment aux régions vaudoises",
-  "category": "Économie",
-  "date": "2026-12-04",
-  "summary": "Une étude inédite chiffre à environ 110 millions de francs les retombées de neuf grands événements vaudois dans leurs régions. Ce que mesure ce montant, qui en profite et ce qu'il ne dit pas.",
-  "body": [
-   "Un festival, ce n'est pas seulement une scène et quelques soirées réussies. C'est aussi des tables occupées, des chambres réservées et des salaires versés autour du site. Ce vendredi 4 décembre à Lausanne, le Canton et Vaud Promotion ont mis un chiffre sur cet effet : environ 110 millions de francs de retombées pour les régions qui accueillent neuf grands événements vaudois, et l'équivalent d'environ 700 emplois à plein temps.",
-   "Qui a été passé au crible",
-   "L'échantillon va bien au-delà de la musique : Paléo, Montreux Jazz, Visions du Réel, Montreux Comedy, Athletissima, le Prix de Lausanne, Avenches Tattoo, le Festival international de ballons et, pour la région morgienne, la Fête de la Tulipe. Ils se répartissent dans six régions et sur les quatre saisons.",
-   "Réalisée par la société lausannoise bloomUp sur les éditions 2025-2026, l'étude a été souhaitée par les festivals eux-mêmes et pilotée par Vaud Promotion, avec le soutien du service cantonal de promotion de l'économie. Selon la conseillère d'État Isabelle Moret, c'est la première fois que la contribution de neuf grands festivals à l'économie régionale est chiffrée.",
-   "Les chiffres, sans les confondre",
-   "Premier montant : environ 240 millions de francs de dépenses liées aux événements. Il additionne ce que les visiteurs dépensent hors billets (168,4 millions) et les charges des organisateurs hors salaires (71,9 millions). Tout cet argent n'est pas pour autant nouveau pour la région.",
-   "Les 110 millions mesurent autre chose : les revenus générés dans les régions hôtes grâce aux festivals. On y trouve 32,5 millions de salaires directs versés à des résidents et environ 77 millions de revenus indirects et induits, c'est-à-dire ce qui circule ensuite chez les fournisseurs et dans la consommation des ménages. Il ne s'agit ni d'un chiffre d'affaires ni d'un bénéfice, et les deux montants ne s'additionnent pas.",
-   "Quant aux 700 emplois, il s'agit d'un volume de travail exprimé en pleins temps sur une année, et non de 700 postes créés. La synthèse en attribue 456 à l'économie locale, grâce aux dépenses du public, et 248 aux organisations.",
-   "Restaurants et hôtels en première ligne",
-   "Parmi l'argent nouveau apporté par les visiteurs, la restauration capte 34 % et l'hébergement 23 %. Viennent ensuite les transports (16 %), les loisirs en dehors du festival (14 %) et les achats divers (13 %).",
-   "La nuit sur place change tout. La dépense médiane atteint 518 francs pour une personne qui dort hors de chez elle, contre 145 francs pour une visite à la journée. La médiane est la valeur du milieu, moins sensible aux extrêmes qu'une moyenne.",
-   "Le public vient aussi de loin : plus de deux visiteurs sur trois n'habitent pas la région hôte, et près d'un sur deux vient de l'extérieur du canton. Au total, les neuf rendez-vous cumulent 1,34 million de présences, pour environ 562 000 visiteurs uniques estimés.",
-   "Ce que ça change pour les habitants",
-   "Pour un restaurateur, un hôtelier ou un commerçant, l'étude indique où se situe le potentiel : retenir le public une soirée ou une nuit de plus. Plus de 480 commerces et entreprises locaux sont déjà impliqués dans ces manifestations, selon le communiqué.",
-   "Plus de 100 partenariats associatifs sont recensés, et les bénévoles ont déclaré plus de 180 000 heures de travail, soit près de 100 pleins temps. La synthèse les valorise à environ 7,3 millions de francs, au tarif de 40 francs l'heure. Côté mobilité, la part du public venu en transports publics ou en mobilité douce varie fortement, de 11 % à 79 % selon l'événement.",
-   "Des limites à garder en tête",
-   "L'État qualifie son estimation de prudente : seules comptent les dépenses qui n'auraient pas eu lieu dans la région sans le festival. La prudence reste néanmoins de mise. Les données des organisateurs n'ont pas été auditées et les 4050 réponses de visiteurs ne forment pas forcément un échantillon représentatif.",
-   "Surtout, les 110 millions ne sont pas un gain net pour le canton. Un Lausannois qui dépense à Nyon compte comme un apport pour la région nyonnaise, pas comme de l'argent neuf pour Vaud. L'étude ne mesure pas non plus le rendement des subventions.",
-   "Les réactions et la suite",
-   "Seuls des résultats globaux ont été présentés, chaque festival recevant ses propres données, pour éviter de les mettre en concurrence. Le patron du Montreux Jazz, Mathieu Jaton, y voit la preuve que les organisateurs sont « de véritables acteurs touristiques », tout en appelant à lire les moyennes avec prudence, rapporte Keystone-ATS. Pour Daniel Rossellat, patron de Paléo, les retombées réelles sont même plus larges : faute d'hôtels suffisants à Nyon, des festivaliers logent ailleurs, notamment à Genève.",
-   "Et maintenant ? Le Canton veut inscrire la démarche dans la durée et appliquer la méthode à d'autres festivals vaudois. Aucun calendrier n'a été annoncé. La synthèse est en ligne sur le site de l'État."
-  ],
-  "sources": [
-   {
-    "name": "État de Vaud – Communiqué : neuf grands festivals génèrent environ 110 millions de francs de retombées (04.12.2026)",
-    "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/neuf-grands-festivals-generent-environ-110-millions-de-francs-de-retombees-economiques-dans-les-regions-vaudoises"
-   },
-   {
-    "name": "bloomUp / Vaud Promotion – Synthèse de l'étude d'impact des festivals vaudois, éditions 2025–2026",
-    "url": "https://www.vd.ch/fileadmin/user_upload/accueil/fichiers_pdf/2026_d%C3%A9cembre_actus/Synthese_EtudeImpactFestivalsVaudois.pdf"
-   },
-   {
-    "name": "LFM / Keystone-ATS – Une étude évalue les retombées des grands festivals vaudois (04.12.2026)",
-    "url": "https://www.lfm.ch/actualite/culture/une-etude-evalue-les-retombees-des-grands-festivals-vaudois/"
-   }
-  ],
-  "author": "Jean-François Rossel",
-  "motif": "festival"
- },
- {
-  "slug": "lausanne-samedi-5-decembre-2026-tram-en-fete-manifestation-bo-noel-match-guide-circulation",
-  "title": "Tram gratuit, cortège, Bô Noël et match : comment traverser Lausanne ce samedi 5 décembre",
-  "category": "Mobilité",
-  "date": "2026-12-04",
-  "summary": "Quatre rendez-vous se superposent samedi à Lausanne et la police annonce des déviations. Horaires, rues concernées et conseils pour organiser votre journée.",
-  "body": [
-   "Si vous comptiez descendre en ville ce samedi sans regarder l'heure, mieux vaut changer de plan. Le 5 décembre, Lausanne cumule la fête du nouveau tram, une manifestation au centre, l'affluence de Bô Noël et un match de football en soirée à la Pontaise. Dans un avis publié jeudi, la Ville prévient que la foule sera importante et que la police devra dévier la circulation. Son conseil : privilégier les transports publics.",
-   "Le cortège : de Chauderon à la place du Tunnel",
-   "Le rassemblement est annoncé dès 14 h à la place Chauderon. Le parcours emprunte ensuite la rue des Terreaux, le Grand-Pont, la rue Pépinet, la rue Centrale et la rue Saint-Martin, avant la placette puis la place du Tunnel, point d'arrivée.",
-   "L'avis de la Ville n'indique ni l'organisateur, ni le motif, ni l'heure de fin. Il ne détaille pas non plus les lignes de bus touchées. Impossible donc de savoir à l'avance à quel moment chaque rue sera de nouveau praticable. Si vous devez passer par ce secteur l'après-midi, prévoyez de la marge et contrôlez votre trajet juste avant de partir.",
-   "Le tram : parade dès 11 h, trajets offerts de 13 h à 17 h",
-   "C'est le rendez-vous attendu de la journée. La fête se tient notamment place de l'Europe, au Flon, avec une grande parade artistique dès 11 h, avant l'inauguration officielle. Des animations et des points de découverte sont aussi prévus le long de la ligne.",
-   "De 13 h à 17 h, le public pourra monter gratuitement dans le tram, entre Lausanne-Flon et Renens-Gare. C'est un avant-goût : une fois la fête passée, il faudra patienter jusqu'au dimanche 13 décembre, jour du changement d'horaire, pour embarquer de nouveau.",
-   "Ce qui change vraiment le 13 décembre",
-   "Après des années de chantier, et avec l'autorisation de l'Office fédéral des transports, la nouvelle ligne portera le numéro 5. Elle compte dix arrêts à Lausanne, Prilly et Renens, pour un trajet d'environ un quart d'heure. Les rames passeront d'abord toutes les dix minutes, puis toutes les six minutes dans le courant de 2027. Chacune mesure 45 mètres et peut transporter environ 300 personnes. Les Transports publics de la région lausannoise (tl) estiment la fréquentation à 13 millions de voyageurs la première année.",
-   "Le réseau de bus s'adapte au même moment. La ligne 19 sera supprimée, la ligne 17 ne circulera plus qu'entre Renens et Villars-Sainte-Croix (Croix-Péage), et les lignes 7 et 18 emprunteront la voie du tram entre Galicien et la halle de Sébeillon. Si l'une d'elles fait partie de vos trajets quotidiens, vérifiez votre correspondance avant le lundi 14.",
-   "Bô Noël : les horaires du samedi",
-   "La douzième édition de Bô Noël, ouverte depuis le 20 novembre et jusqu'au 31 décembre, ajoute son public à celui de la journée. Le samedi, les chalets de restauration ouvrent de 11 h à 23 h et les chalets boutiques de 11 h à 20 h. Les organisateurs recommandent toutefois de vérifier les horaires propres à chaque lieu.",
-   "Deux spectacles de la série « Samedis en fête » sont programmés à 17 h et 18 h 30, dans le secteur de la place Pépinet et de la rue Centrale. Ces deux endroits figurent aussi sur le trajet du cortège de l'après-midi : un détail à garder en tête si vous venez en famille.",
-   "Vous cherchez un sapin ? Le marché de la place de la Riponne est ouvert tous les jours de 8 h 30 à 19 h jusqu'au 24 décembre.",
-   "En soirée, direction la Pontaise",
-   "Le Stade-Lausanne-Ouchy reçoit le FC Winterthour au stade olympique de la Pontaise. Selon le programme publié par le club zurichois, le coup d'envoi sera donné à 18 h. Les spectateurs se déplaceront ainsi au moment où le centre accueille encore les visiteurs des marchés de Noël.",
-   "Nos conseils pour organiser la journée",
-   "Pour profiter du tram gratuit, visez la plage de 13 h à 17 h, en sachant qu'elle chevauche le début du rassemblement à Chauderon, non loin du Flon. Pour la parade, arrivez avant 11 h.",
-   "Pour des achats au centre, la matinée permet d'éviter le cortège, attendu dès 14 h. Les chalets n'ouvrent cependant qu'à 11 h.",
-   "Dans tous les cas, laissez si possible la voiture à la maison et consultez les informations des tl le jour même : des déviations peuvent modifier un itinéraire habituel.",
-   "Enfin, un réflexe à prendre dès samedi, surtout avec des enfants : les tl rappellent que le tram est toujours prioritaire, y compris face aux piétons. Regardez des deux côtés avant de traverser la voie."
-  ],
-  "sources": [
-   {
-    "name": "Ville de Lausanne – Samedi 5 décembre 2026 : perturbations de circulation au centre-ville (03.12.2026)",
-    "url": "https://www.lausanne.ch/applications/actualites/index.php?actu_id=91530"
-   },
-   {
-    "name": "tl / Ville de Lausanne – Communiqué sur la mise en exploitation du tramway (13.11.2026)",
-    "url": "https://www.lausanne.ch/applications/actualites/Next/serve.php?id=18192"
-   },
-   {
-    "name": "Tramway lausannois – Le tram en fête, le 5 décembre",
-    "url": "https://tramway-lausannois.ch/"
-   },
-   {
-    "name": "Bô Noël – Informations et horaires",
-    "url": "https://bo-noel.ch/informations/"
-   },
-   {
-    "name": "Bô Noël – Samedis en fête",
-    "url": "https://bo-noel.ch/samedis-en-fete/"
-   },
-   {
-    "name": "Ville de Lausanne – Marchés de Noël et marché des sapins",
-    "url": "https://www.lausanne.ch/vie-pratique/economie-et-commerces/marches-et-commerce-itinerant/marches-lausannois/marche-de-noel.html"
-   },
-   {
-    "name": "FC Winterthur – Stade-Lausanne-Ouchy contre Winterthour, 5 décembre",
-    "url": "https://fcwinterthur.ch/match/2026-2027/16/FC-Stade-Lausanne-Ouchy-vs-FC-Winterthur"
-   }
-  ],
-  "author": "Mauricio Montero",
-  "motif": "tram"
- },
- {
-  "slug": "budget-vaud-2027-premiers-amendements-ecole-unil-hep-grand-conseil-2-decembre",
-  "title": "Budget vaudois 2027 : au premier test, les députés refusent la rallonge pour l'école et les hautes écoles",
-  "category": "Société",
-  "date": "2026-12-04",
-  "summary": "Mercredi, le Grand Conseil est entré en matière sur le budget 2027 puis a écarté les premiers amendements de la gauche pour l'école, l'UNIL et la HEP. Rien n'est encore définitif : le vote final est visé au plus tard le 22 décembre.",
-  "body": [
-   "Pas un franc de plus pour les amendements phares de la gauche sur l'école. Mercredi 2 décembre, au terme d'une longue séance, le Grand Conseil vaudois a rendu ses premiers arbitrages sur le budget 2027 et suivi pour l'essentiel le Conseil d'État sur la formation.",
-   "La journée a commencé par l'entrée en matière, c'est-à-dire l'accord pour examiner le texte. Selon Le Courrier, elle a passé par 115 voix contre 12, avec 6 abstentions. Les députés se sont ensuite attaqués au Département de l'enseignement et de la formation professionnelle, le seul examiné ce jour-là.",
-   "Trois demandes de moyens supplémentaires ont été refusées, d'après l'agence Keystone-ATS : 10 millions de francs pour engager des enseignants à l'école obligatoire, 6 millions pour les classes de 1P et 2P, soit les deux premières années, et 3,7 millions pour le postobligatoire. Ensemble, elles représentaient 19,7 millions.",
-   "Le ministre de la formation, Frédéric Borloz, a fait valoir que le projet renforce déjà les moyens de l'école. De son côté, le Conseil d'État annonçait en septembre 135,8 postes à plein temps au titre de l'adaptation des ressources d'enseignement, de formation et de pédagogie, contre 240,4 au budget 2026. Il prévoyait aussi de pérenniser 123,6 postes d'enseignants liés à l'accueil des élèves ukrainiens, jusqu'ici financés par des crédits supplémentaires.",
-   "Les hautes écoles n'ont pas été épargnées. Les différentes économies proposées par le gouvernement ont été acceptées malgré les protestations de la gauche. Un amendement de 20 millions, destiné à relever les subventions à l'Université de Lausanne (UNIL), à la Haute école pédagogique (HEP) et aux hautes écoles spécialisées cantonales, a été rejeté par le PLR, l'UDC et les Vert'libéraux.",
-   "La gauche estime que ces mesures pèseront lourdement sur ces établissements et leurs étudiants. Frédéric Borloz dit partager les inquiétudes concernant l'UNIL, mais évoque un cap difficile à passer. Sa formule : « On ne coupe pas, on donne un peu moins. »",
-   "Pour comprendre la tension, il faut revenir à l'automne. Le 14 septembre, le gouvernement présentait un budget avec 13,2 milliards de francs de charges, 12,9 milliards de revenus et un déficit d'environ 356 millions. Les charges progressaient de 3,7 % par rapport au budget 2026.",
-   "Le 27 septembre, la population a accepté l'initiative dite des 12 % sur la baisse des impôts. Le Conseil d'État chiffre la perte à 272 millions de francs par an dès 2027. Pour la compenser, il a proposé le 7 octobre 100 millions de mesures d'économie et 172 millions de revenus supplémentaires, dont une tranche supplémentaire de la Banque nationale suisse.",
-   "La contestation a suivi. Le 24 novembre, une nouvelle manifestation a traversé Lausanne à l'appel des syndicats SSP et SUD : environ 4000 personnes selon le décompte de Keystone-ATS, près de 5000 selon la police, 8000 selon le SSP. Les syndicats demandent de puiser dans les réserves et les revenus extraordinaires plutôt que de couper.",
-   "Au Parlement, la fracture est nette. Au premier jour des débats, la droite décrivait un problème de charges, la gauche un manque de recettes. Mercredi, une majoration de 12 % de l'impôt sur les gains immobiliers, réclamée par la gauche, a été refusée.",
-   "Tout n'est pas allé dans le sens du gouvernement pour autant. Sa proposition de réduire la part des communes sur ce même impôt a échoué : elle leur aurait coûté 12,5 millions de francs. Tous partis confondus, les députés ont aussi maintenu les subventions pour l'entretien de certains tronçons de cours d'eau, dits « non corrigés », et des dessertes forestières communales.",
-   "Ce que ça change pour vous ? Pour les familles, élèves et étudiants, les renforts réclamés par la gauche ne figurent pas dans le texte à ce stade. Les documents consultés ne permettent pas de dire comment les économies se traduiront classe par classe ou faculté par faculté. Pour les communes, notamment rurales, deux subventions d'entretien sont préservées et la ponction de 12,5 millions est écartée pour l'instant.",
-   "Ces décisions relèvent en effet du premier débat : le budget n'est pas adopté. Le chantier reste vaste, avec 179 amendements annoncés avant l'ouverture des discussions, auxquels d'autres se sont ajoutés.",
-   "Les travaux se poursuivent les mardis et mercredis des prochaines semaines. Le Grand Conseil vise un vote final au plus tard le mardi 22 décembre. L'issue reste ouverte : en novembre, la Commission des finances avait recommandé, par 8 voix contre 7, de refuser le budget lors du vote final. Une entrée en matière largement acceptée ne garantit donc pas un oui au bout du compte."
-  ],
-  "sources": [
-   {
-    "name": "Keystone-ATS / blue News – Budget vaudois : la droite suit le Conseil d'État sur l'école (02.12.2026)",
-    "url": "https://www.bluewin.ch/fr/infos/suisse/budget-vaudois-la-droite-suit-le-conseil-d-etat-sur-l-cole-li.3695762"
-   },
-   {
-    "name": "Le Courrier – Budget 2027 : début du bras de fer (02.12.2026)",
-    "url": "https://lecourrier.ch/2026/12/02/budget-2027-debut-du-bras-de-fer/"
-   },
-   {
-    "name": "État de Vaud – Projet de budget 2027 (14.09.2026)",
-    "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-presente-un-projet-de-budget-2027-rigoureux-affichant-une-croissance-contenue-des-charges"
-   },
-   {
-    "name": "État de Vaud – Mise en œuvre de l'initiative des 12 % (07.10.2026)",
-    "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/mise-en-oeuvre-de-linitiative-des-12"
-   },
-   {
-    "name": "Keystone-ATS / LFM – Les députés vaudois lancent les débats budgétaires (01.12.2026)",
-    "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/les-deputes-vaudois-lancent-les-debats-budgetaires/"
-   },
-   {
-    "name": "Frapp – Des milliers de manifestants à Lausanne (24.11.2026)",
-    "url": "https://frapp.ch/fr/articles/stories/des-milliers-de-manifestants-a-lausanne-1"
-   },
-   {
-    "name": "État de Vaud – La COFIN recommande un refus en vote final (19.11.2026)",
-    "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/projet-du-budget-2027-la-cofin-a-termine-ses-travaux-et-recommande-un-refus-en-vote-final"
-   }
-  ],
-  "author": "Jean-François Rossel",
-  "motif": "parliament"
- },
- {
- "slug": "morges-velostation-400-places-gare-4-535-millions-second-debat-conseil-communal",
- "title": "Morges : la vélostation à 4,5 millions sous la gare devra repasser au Conseil communal",
- "category": "Mobilité",
- "date": "2026-12-03",
- "summary": "Le projet de 400 places pour vélos sous la place de la Gare n'est pas bouclé : un second débat sera nécessaire. Coût, financements, accès payant et calendrier : voici ce qui est sur la table.",
- "body": [
-  "Quatre cents vélos à l'abri sous la place de la Gare de Morges : le projet attendra encore. Réuni mercredi 2 décembre, le Conseil communal a longuement débattu du crédit de 4,535 millions de francs. Selon le Journal de Morges, un second débat sera nécessaire. Le dossier n'est donc pas bouclé.",
-  "Le projet, tel que la Municipalité l'a présenté, prévoit 400 places accessibles au public : 360 pour des vélos standards et 40 pour des vélos cargo. Les usagers y trouveraient des supports sur deux niveaux, une station de réparation et de gonflage, ainsi que des casiers, dont certains permettraient de recharger une batterie.",
-  "L'accès serait contrôlé, avec vidéosurveillance, et possible 24 heures sur 24, tous les jours. Il faudrait un abonnement à l'année, au mois ou à la semaine, ou alors un accès à la journée.",
-  "L'idée ne date pas d'hier. La mesure figurait déjà en 2012 dans le Projet d'agglomération Lausanne-Morges (PALM), le programme qui coordonne l'urbanisation et les transports de la région. Le plan partiel d'affectation du secteur Morges Gare-Sud a été adopté en 2014. Un avant-projet a ensuite été développé dès 2023 avec les CFF, et l'association Pro Vélo a été consultée.",
-  "La mise à l'enquête, en juin 2024, a suscité quatre oppositions, dont une a été retirée en 2025. Le permis a été délivré en mars 2026. La Municipalité a adopté sa demande de crédit le 24 août, avant de la transmettre au Conseil communal en septembre.",
-  "Ses arguments : encourager les habitants à préférer le vélo à la voiture, faciliter la combinaison entre vélo et transports publics, mieux protéger les deux-roues contre le vol et libérer de la place en surface pour des espaces publics plus calmes.",
-  "Les 4,535 millions, toutes taxes comprises, ne seraient pas entièrement à la charge de Morges. Les CFF doivent verser un forfait de 750 000 francs et la Confédération, au titre du PALM, au maximum 920 000 francs. Après ces deux apports, soit 1,67 million, il reste 2,865 millions. Le préavis mentionne aussi 150 000 francs tirés d'un fonds lié au secteur Gare-Sud, destinés aux aménagements paysagers provisoires en surface.",
-  "Dans le détail, le poste le plus lourd concerne les travaux préparatoires et l'excavation, à 1,375 million. Viennent ensuite le gros œuvre, à 916 000 francs, et les honoraires, à 833 000 francs.",
-  "Et une fois ouverte ? La Ville estime les frais d'exploitation à 50 500 francs par an : entretien technique, eau et électricité, prestations confiées à l'extérieur. En face, elle attend environ 45 000 francs de recettes d'abonnements par année en régime de croisière. Le préavis juge que l'équipement devrait être proche de l'équilibre.",
-  "Cette comparaison ne comprend toutefois pas le coût de l'investissement. L'amortissement sur 30 ans représente 151 167 francs par an, auxquels le préavis ajoute 20 853 francs de charge d'intérêts. Le crédit serait financé par l'emprunt, dans une ville qui annonce un déficit de 10,7 millions au budget 2027.",
-  "Ce que ça change pour vous : rien dans l'immédiat. Si le crédit est accepté, les pendulaires disposeraient d'un stationnement fermé et surveillé près des trains. Il ne serait pas gratuit pour autant. Les tarifs ne sont pas encore fixés : la Ville veut s'appuyer sur ceux des autres vélostations de l'arc lémanique et les préciser dans les prochains mois. Le chantier impliquerait aussi de déplacer huit places de taxis et une place réservée aux personnes à mobilité réduite au sud des escaliers de la gare.",
-  "La vélostation s'inscrit dans un secteur en pleine transformation. Les CFF devaient lancer le 1er décembre la construction du nouveau bâtiment voyageurs, selon la Ville. Une deuxième phase est prévue dans la seconde quinzaine de janvier 2027, avec un nouveau plan de circulation qui doit maintenir les transports publics régionaux, les taxis et les livraisons. L'accès aux quais reste possible par l'entrée principale.",
-  "Pour la vélostation elle-même, le calendrier présenté en août prévoyait une signature de la convention de cofinancement en décembre 2026, un début des travaux durant l'hiver 2026-2027, environ deux ans et demi de chantier et une mise en service à la fin de 2028. Ces échéances supposent le feu vert au crédit.",
-  "La prochaine étape est donc le second débat au Conseil communal. Les sources consultées n'en précisent pas la date et ne permettent pas de détailler les positions des groupes politiques : nous y reviendrons lorsqu'elles seront connues."
- ],
- "sources": [
   {
-   "name": "Ville de Morges – Préavis N° 21/9.26 sur la vélostation",
-   "url": "https://www.morges.ch/media/document/3/preavis-21-2-9-26-velostation-demande-credit.pdf"
+    "slug": "lausanne-budget-2027-conseil-communal-8-9-decembre-commission-refuse-eag-26-amendements-146-millions-subventions",
+    "title": "Budget de Lausanne : refusé en commission, il se joue mardi au Conseil communal",
+    "category": "Région",
+    "date": "2026-12-06",
+    "summary": "Rejeté par la commission des finances, le budget 2027 de Lausanne (déficit de 77,7 millions) arrive devant un Conseil communal sans majorité claire. Subventions, places d'accueil et postes en dépendent.",
+    "body": [
+      "Mardi soir, le Conseil communal de Lausanne s'attaque à un budget que sa propre commission des finances a refusé de recommander. Selon Blick, ce refus est « rarissime » dans la capitale vaudoise. Le débat est fixé aux 8 et 9 décembre. Et l'enjeu dépasse les chiffres : sans budget adopté, la Ville ne pourrait plus verser normalement ses subventions.",
+      "Le point de départ n'a pourtant rien de spectaculaire. Présenté le 6 octobre, le budget 2027 affiche un déficit de 77,7 millions de francs, soit à peine 0,3 million de moins que celui de 2026, selon le dossier de presse de la Ville. L'autofinancement reste faible, à 36 millions, pour 234 millions d'investissements nets : l'écart entre les deux, environ 198 millions, reste à couvrir par d'autres moyens, notamment l'emprunt. Nous avions détaillé ces chiffres le 24 novembre ; ce qui change aujourd'hui, c'est la partie politique.",
+      "Car le Conseil communal élu en mars 2026 n'a plus la même physionomie. Selon Blick, le PS et les Verts ont perdu la majorité absolue, et Ensemble à Gauche (EàG) occupe 19 des 100 sièges, ce qui en fait la troisième force. Or ce groupe juge le budget trop austère. Il a déposé plus de 26 amendements qui, additionnés, ajouteraient plus de 146 millions de dépenses. Son chef de file Guillaume Matthey reconnaît lui-même que ce total est surévalué, car certaines propositions se recoupent, mais il admet que l'ensemble triplerait le déficit. Il se dit pourtant ouvert à la discussion.",
+      "La Municipalité, elle, rejette le reproche d'austérité. Le syndic Grégoire Junod parle d'un budget « à des années-lumière » d'une politique d'austérité, et rappelle que la Ville a réussi à stabiliser son endettement, qui reste important. Le chef de groupe socialiste Mountazar Jaffar abonde : selon lui, aucune coupe n'est proposée, et Lausanne serait la ville suisse la plus endettée par habitant, plus endettée que l'État de Vaud. Cette comparaison est celle du PS ; elle n'a pas été recoupée ici avec des chiffres officiels de dette.",
+      "Reste une équation arithmétique que personne ne résout facilement. Une alliance du PS avec la droite écarterait d'office les amendements d'EàG, mais le PS et les Verts refusent de s'allier à elle. Un accord avec EàG obligerait en revanche la gauche à accepter une partie de ses demandes, que le PS se dit prêt à examiner. Et un rejet pur et simple n'est, selon Blick, toléré par aucun camp, car l'absence de budget bloquerait les subventions.",
+      "Ce que ça change concrètement pour les habitants ? Le risque touche d'abord les associations, les institutions culturelles et sociales qui reçoivent un soutien communal. Le syndic évoque une « lourde responsabilité » à leur égard. Selon les responsables politiques, l'absence de budget fragiliserait les dépenses nouvelles prévues au projet : parmi elles, les plus de 200 places d'accueil préscolaire et parascolaire créées depuis la rentrée et 90 places de vacances, financées pour environ 2 millions de francs selon la Ville, ainsi que 46,7 postes à plein temps supplémentaires, surtout dans la cohésion sociale et l'accueil de jour. Nous n'avons pas trouvé de document précisant quelles prestations seraient concrètement gelées ; à ce stade, il s'agit de l'avertissement des responsables politiques.",
+      "L'ordre du jour de la séance du 8 décembre donne une idée de l'ampleur de la soirée. Le budget de fonctionnement 2027 et le plan des investissements 2027-2030 (préavis 2026/75) figurent au point 10, avec une demande de traitement prioritaire de la Municipalité. Deux rapports de majorité et un rapport de minorité sont annoncés. Suivent les crédits-cadres 2027-2028, les autorisations d'achats, les crédits supplémentaires 2026 et un projet de règlement sur l'octroi des subventions, justement le sujet qui crispe.",
+      "Le calendrier est donc serré. Le vote est attendu les 8 et 9 décembre selon Blick, soit quelques semaines avant l'entrée dans l'année 2027. La suite en cas de refus (nouveau projet, régime provisoire) n'est pas détaillée dans les documents consultés.",
+      "En arrière-plan, pèse la relation avec le canton. Depuis l'acceptation, le 27 septembre, de l'initiative demandant une baisse de 12 % des impôts cantonaux, Grégoire Junod craint des reports de charges du canton vers les communes, surtout dès 2028. Un budget communal difficile à voter en 2026 s'annonce encore plus délicat à construire ensuite.",
+      "Pour les Lausannois, la soirée de mardi dira si la nouvelle composition du Conseil sait produire un compromis, ou si le budget devra être renégocié en pleine période de fêtes. Au moment de la rédaction, le résultat du vote n'est pas connu."
+    ],
+    "sources": [
+      {
+        "name": "Ville de Lausanne – Budget 2027, dossier de présentation à la presse (6 octobre 2026)",
+        "url": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=18102"
+      },
+      {
+        "name": "Ville de Lausanne – Ordre du jour du Conseil communal du 8 décembre 2026",
+        "url": "https://www.lausanne.ch/apps/agir/seance/OJ_CC_08_12_2026.pdf"
+      },
+      {
+        "name": "Blick – Budget Lausanne : l'extrême gauche ira-t-elle jusqu'à la rupture ?",
+        "url": "https://www.blick.ch/fr/suisse/romande/budget-lausanne-lextreme-gauche-ira-t-elle-jusqua-la-rupture/d0f0bbs"
+      },
+      {
+        "name": "La Télé (Keystone-ATS) – Lausanne table sur un déficit de 77 millions en 2027",
+        "url": "https://latele.ch/index.php/articles/lausanne-table-sur-un-deficit-de-77-millions-en-2027"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "parliament"
   },
   {
-   "name": "Ville de Morges – Le Conseil communal du 2 décembre 2026",
-   "url": "https://www.morges.ch/actualites/le-conseil-communal-du-2-decembre-2026-214480"
+    "slug": "epic-hopitaux-vaudois-chuv-referendum-echec-dossier-patient-207-6-millions",
+    "title": "Hôpitaux vaudois : le référendum contre le logiciel américain Epic échoue, la voie est libre au CHUV",
+    "category": "Société",
+    "date": "2026-12-05",
+    "summary": "Avec 3500 signatures sur les 12 000 requises, les opposants n'obtiendront pas de vote populaire. Le futur dossier patient informatisé du CHUV et de onze hôpitaux, devisé à 207,6 millions de francs, peut avancer.",
+    "body": [
+      "Les Vaudois ne voteront pas sur Epic. Le référendum contre ce logiciel américain, choisi pour remplacer le dossier patient informatisé du CHUV et de onze autres hôpitaux du canton, a échoué. Selon Keystone-ATS, qui l'annonçait vendredi 4 décembre, le comité n'a récolté que 3500 signatures sur les 12 000 nécessaires. Le délai de récolte courait jusqu'à ce 5 décembre. « Le temps a manqué », reconnaissent les opposants.",
+      "De quoi parle-t-on ? Le dossier patient informatisé, ou DPI, est l'outil de travail des soignants : c'est là qu'est documentée et suivie la prise en charge à l'hôpital. Il ne faut pas le confondre avec le dossier électronique du patient (DEP), un dispositif distinct.",
+      "Pourquoi changer ? L'actuel système, Soarian, équipe le CHUV et les hôpitaux partenaires depuis 2009. Selon l'exposé des motifs du Conseil d'État, son éditeur, Oracle, a annoncé la fin du support et de la maintenance à l'horizon 2027. Le document signale aussi qu'un composant dont Soarian dépend, le navigateur Internet Explorer, doit disparaître en 2029, ce qui rendrait le système inutilisable. Il juge en outre l'outil inadapté aux urgences, aux soins intensifs et aux blocs opératoires.",
+      "Un appel d'offres a été lancé en septembre 2024 et le marché attribué à Epic le 20 novembre 2025, sous réserve de l'accord des députés. La procédure avait été contestée par l'éditeur genevois Kheops, dont les recours ont été rejetés, rapporte le site spécialisé ICTjournal.",
+      "Au Grand Conseil, le débat a été long. L'entrée en matière a été acceptée fin août. Le 22 septembre, les quatre décrets ont passé la rampe avec environ 80 voix contre une trentaine, selon Keystone-ATS.",
+      "L'investissement atteint 207,6 millions de francs. Dans le projet présenté en février, il se répartissait entre un crédit de 104,5 millions pour le CHUV, des garanties d'emprunt allant jusqu'à 53,1 millions pour les hôpitaux partenaires et 50 millions pour l'équipe de projet. Les députés ont ensuite revu le montage : l'État met 63 millions de plus, sans que le total change. À cela s'ajoutera le fonctionnement, estimé à environ 23 millions par an.",
+      "Qu'est-ce que cela change pour les patients ? Rien dans l'immédiat. À terme, le gouvernement promet une meilleure qualité et une meilleure sécurité des soins, des parcours mieux coordonnés, moins de saisies répétées pour le personnel et moins d'examens ou de traitements faits à double grâce au partage des informations. Ce sont des objectifs annoncés, qui devront se vérifier une fois l'outil en service.",
+      "Tous les hôpitaux du canton ne sont pas concernés. Dans la région, un point mérite l'attention : l'Ensemble hospitalier de la Côte (EHC), qui exploite notamment l'hôpital de Morges, ne participe pas à ce projet.",
+      "Le cœur de la dispute, ce sont les données. Les partisans d'Epic affirment qu'elles seront hébergées en Suisse et soumises au droit helvétique. Les opposants répondent que le Cloud Act, une loi américaine, pourrait contraindre une entreprise des États-Unis à livrer des données qu'elle contrôle, même stockées ici. Ils redoutent aussi une dépendance financière et technologique durable, et regrettent qu'aucune solution locale n'ait été retenue. Le comité réunissait notamment des députés de l'UDC, du POP et des Vert'libéraux.",
+      "Et la solution développée aux Hôpitaux universitaires de Genève ? Dans une réponse à un député résumée par ICTjournal, le Conseil d'État explique avoir privilégié un système intégré et rapide à déployer. Il précise que les HUG n'avaient pas déposé d'offre et qu'aucune comparaison fonctionnelle détaillée des deux logiciels n'a été menée. Les défenseurs d'Epic soulignent aussi qu'il est déjà utilisé à Zurich, Berne et Lucerne.",
+      "Le Parlement a tout de même ajouté des garde-fous, toujours selon ICTjournal : respect des recommandations fédérales sur le stockage souverain, présence d'un juriste spécialisé en protection des données dans la gouvernance et audit externe chaque année.",
+      "La suite ? Le gouvernement évoquait un déploiement en deux à trois ans, un calendrier serré au vu de la fin annoncée du support de Soarian. Quant aux opposants, ils ne rangent pas leurs arguments : ils veulent élargir le débat à la dépendance envers des géants comme Google ou Microsoft, renforcer le cadre légal sur la souveraineté numérique et alerter les autres cantons."
+    ],
+    "sources": [
+      {
+        "name": "État de Vaud – communiqué du 12 février 2026 sur le nouveau dossier patient informatisé",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/demarrage-des-travaux-pour-un-nouveau-dossier-patient-informatise-dpi-vd"
+      },
+      {
+        "name": "Conseil d'État vaudois – exposé des motifs 26_LEG_9 (février 2026)",
+        "url": "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2022-2027/26_LEG_9_TexteCE.pdf"
+      },
+      {
+        "name": "LFM / Keystone-ATS – échec du référendum anti-Epic (4 décembre 2026)",
+        "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/dossier-patient-informatise-echec-du-referendum-anti-epic/"
+      },
+      {
+        "name": "La Télé / Keystone-ATS – le vote final du Grand Conseil (22 septembre 2026)",
+        "url": "https://latele.ch/articles/hopitaux-vaudois-le-grand-conseil-valide-le-choix-du-logiciel-epic"
+      },
+      {
+        "name": "ICTjournal – référendum, historique et débats sur Epic",
+        "url": "https://www.ictjournal.ch/news/2026-10-30/un-referendum-lance-contre-le-choix-depic-dans-les-hopitaux-vaudois-update"
+      },
+      {
+        "name": "Medinside – l'entrée en matière et les établissements non participants",
+        "url": "https://www.medinside.ch/fr/epic-le-grand-conseil-vaudois-decide-dentrer-en-matiere-20260826"
+      }
+    ],
+    "author": "Mauricio Montero",
+    "motif": "parliament"
   },
   {
-   "name": "Journal de Morges – La méga vélostation morgienne fera encore débat",
-   "url": "https://journaldemorges.ch/actualite/politique/la-mega-velostation-morgienne-fera-encore-debat/"
+    "slug": "mobilis-nouveaux-tarifs-13-decembre-2026-lausanne-morges-cossonay-billets-abonnements",
+    "title": "Transports publics : le 13 décembre, le billet lausannois grimpe à 4,10 francs, la carte journalière baisse",
+    "category": "Mobilité",
+    "date": "2026-12-05",
+    "summary": "Dans huit jours, la grille Mobilis change à Lausanne, Morges et dans tout le canton. Billets en hausse, certaines cartes journalières en baisse, abonnements trois zones inchangés : le point pour choisir le bon titre.",
+    "body": [
+      "Vingt centimes de plus à chaque trajet, mais une journée entière parfois moins chère : dès le dimanche 13 décembre 2026, les transports publics vaudois changent de tarifs. La communauté tarifaire Mobilis annonce une hausse moyenne de 3,9 %. Derrière cette moyenne, les écarts sont nets d'un titre à l'autre.",
+      "Billets : la hausse à chaque trajet",
+      "À Lausanne, un trajet dans le Grand Lausanne, c'est-à-dire les zones 11 et 12, est facturé au tarif de deux zones. En 2e classe, le billet plein tarif passe de 3,90 à 4,10 francs, soit environ 5 % de plus. Le billet réduit, destiné notamment aux détenteurs du demi-tarif et aux enfants de 6 à 15 ans, grimpe de 2,40 à 2,70 francs : 12,5 % d'un coup.",
+      "En ville de Morges, qui tient dans la seule zone 30, le billet d'une zone passe de 3,20 à 3,40 francs, et de 2,40 à 2,50 francs au tarif réduit. Pour trois zones, il monte de 5,80 à 6 francs. La nouvelle grille mentionne aussi un billet « court parcours », limité à trois arrêts à Lausanne et Morges, à 2,40 francs.",
+      "La carte journalière, le bon calcul",
+      "C'est la bonne surprise. Pour deux zones, la carte journalière plein tarif en 2e classe recule de 9,80 à 9,50 francs, et sa version réduite de 6,90 à 6,30 francs. Pour une zone, elle passe de 9,20 à 8,50 francs.",
+      "Concrètement, à Lausanne, un aller-retour avec deux billets coûtera 8,20 francs au plein tarif : cela reste moins cher que la carte. Dès le troisième billet, soit 12,30 francs au total, la journalière à 9,50 francs l'emporte. Attention, la baisse n'est pas générale : pour trois zones au plein tarif, elle passe de 11,60 à 12 francs.",
+      "Abonnements : tout dépend du nombre de zones",
+      "Pour un adulte voyageant en 2e classe sur deux zones, dont le Grand Lausanne, l'abonnement mensuel passe de 78 à 81 francs et l'annuel de 702 à 729 francs. La version junior annuelle monte de 495 à 513 francs.",
+      "Sur une zone, comme en ville de Morges, l'annuel adulte passe de 639 à 666 francs et l'annuel junior de 450 à 468 francs.",
+      "En revanche, les abonnements adultes de trois et quatre zones ne bougent pas : l'annuel reste respectivement à 1008 et 1305 francs en 2e classe. Sur cinq zones, il passe de 1539 à 1575 francs.",
+      "Repère utile : l'abonnement annuel coûte l'équivalent de neuf abonnements mensuels. Si vous en achetez davantage sur douze mois, l'annuel mérite un calcul.",
+      "Pourquoi les prix montent",
+      "La hausse avait été annoncée le 31 mars, en même temps que celle de la branche à l'échelle suisse. Les quinze entreprises membres de Mobilis invoquent des coûts d'exploitation en nette progression, notamment pour l'énergie, l'entretien et l'amortissement des infrastructures, dans un contexte financier serré. Elles soulignent aussi que l'offre s'est fortement étoffée en dix ans, avec davantage de RER Vaud et des réseaux urbains et régionaux plus denses. Selon la communauté, ses prix n'ont été adaptés que deux fois durant cette période.",
+      "Au niveau national, le Surveillant des prix a obtenu en août un compromis avec l'Alliance SwissPass et les CFF : la hausse moyenne des titres du Service direct, annoncée à 3,9 %, a été ramenée à 3,6 %. L'effort porte sur l'abonnement général : l'AG adulte de 2e classe coûtera 4095 francs, soit 100 francs de plus au lieu des 200 prévus. Les CFF doivent en outre proposer en 2027 des billets dégriffés pour au moins 90 millions de francs de rabais. Ce taux national ne doit pas être confondu avec la grille Mobilis.",
+      "Aides lausannoises à vérifier",
+      "La Ville de Lausanne subventionne l'abonnement annuel Mobilis des zones 11 et 12 pour certains habitants : personnes retraitées, bénéficiaires de prestations complémentaires AVS ou AI, jeunes en formation postobligatoire jusqu'à 24 ans. Selon la catégorie, l'aide couvre la moitié du prix ou davantage, une contribution restant à charge. La demande de bon de réduction peut se faire en ligne.",
+      "Avant le 13 décembre",
+      "Les prix actuels s'appliquent jusqu'au samedi 12 décembre inclus. Les pages tarifaires consultées ne précisent pas le sort d'un titre ou d'un renouvellement acheté à l'avance : avant d'anticiper un achat, posez la question à un guichet. Vérifiez aussi vos zones sur le plan Mobilis. Cossonay et Penthalaz, par exemple, se trouvent dans des zones différentes, et le funiculaire qui les relie demande un billet de deux zones.",
+      "Le 13 décembre est aussi la date du changement d'horaire et de la mise en service du tram entre Renens et le Flon : deux bonnes raisons de revoir ses habitudes avant la reprise de lundi."
+    ],
+    "sources": [
+      {
+        "name": "Mobilis Vaud – Grille tarifaire dès le 13 décembre 2026",
+        "url": "https://www.mobilis-vaud.ch/wp-content/uploads/2021/08/Grille-tarifaire-H27-13-decembre-2026.pdf"
+      },
+      {
+        "name": "Mobilis Vaud – Tarifs valables jusqu'au 12 décembre 2026",
+        "url": "https://www.mobilis-vaud.ch/tarifs/"
+      },
+      {
+        "name": "Mobilis Vaud – Règlement tarifaire T651.22 (zones du Grand Lausanne)",
+        "url": "https://www.mobilis-vaud.ch/wp-content/uploads/2021/08/T651.22_15.12.2024.pdf"
+      },
+      {
+        "name": "MBC – Zones Mobilis à Morges et Cossonay",
+        "url": "https://www.mbc.ch/mobilis"
+      },
+      {
+        "name": "LFM / Keystone-ATS – Mobilis augmente aussi ses prix",
+        "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/transports-publics-vaudois-mobilis-augmente-aussi-ses-prix/"
+      },
+      {
+        "name": "Confédération – Accord sur les mesures tarifaires de décembre 2026",
+        "url": "https://www.admin.ch/fr/newnsb/AU8_APWrkLN5RPPMOlCGk"
+      },
+      {
+        "name": "Ville de Lausanne – Subvention pour les transports publics",
+        "url": "https://www.lausanne.ch/officiel/administration/sport-et-cohesion-sociale/inclusion-et-actions-sociales-de-proximite/subventions-mobilite/subvention-transports-publics.html"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "tram"
   },
   {
-   "name": "Ville de Morges – Chantier sur la place de la Gare",
-   "url": "https://www.morges.ch/actualites/prochaine-ouverture-de-chantier-sur-la-place-de-la-gare-214075"
-  }
- ],
- "author": "Mauricio Montero",
- "motif": "velo",
- "image": "morges-velostation-gare.jpg",
- "image_credit": "Illustration générée par IA"
-},
- {
-  "slug": "jo-hiver-2038-lausanne-ceremonie-ouverture-parlement-200-millions-sans-vote-populaire",
-  "image": "jo-2038-lausanne-hiver.jpg",
-  "image_credit": "Illustration générée par IA",
-  "title": "JO 2038 : Berne débloque 200 millions, et Lausanne se rapproche de la cérémonie d'ouverture",
-  "category": "Sport",
-  "date": "2026-12-03",
-  "summary": "Le Parlement soutient les Jeux d'hiver 2038 sans vote populaire national. Lausanne accueillerait l'ouverture et deux disciplines, mais la facture vaudoise reste à préciser.",
-  "body": [
-   "En 2038, une cérémonie d'ouverture des Jeux olympiques d'hiver pourrait se tenir à Lausanne. L'hypothèse a pris un sérieux relief cette semaine : mercredi 2 décembre, le Conseil des Etats a soutenu à l'unanimité une contribution fédérale de 200 millions de francs au maximum pour les Jeux olympiques et paralympiques d'hiver. Le Conseil national l'avait déjà acceptée le 1er octobre, par 137 voix contre 40.",
-   "Le peuple suisse ne votera pas. Le 1er octobre, le National a refusé, par 106 voix contre 78, de soumettre le projet au référendum. Jeudi 3 décembre, il a encore accepté tacitement d'imposer une transparence totale sur les prestations financières. Selon l'agence Keystone-ATS, le dossier est désormais « sous toit » à Berne. Cela ne signifie pas que les Jeux sont attribués : la décision appartient au Comité international olympique (CIO).",
-   "Pour Lausanne, l'enjeu est concret. Dans la planification actuelle, la capitale vaudoise accueillerait la cérémonie d'ouverture, la cérémonie de clôture revenant à Berne. Deux disciplines olympiques lui sont attribuées : le patinage artistique et le short-track. La ville figure aussi parmi les sites prévus pour les Jeux paralympiques.",
-   "Le reste serait réparti dans tout le pays. Genève recevrait le curling et le patinage de vitesse, Crans-Montana le ski alpin, tandis que Zurich, Zoug et Lugano se partageraient le hockey. Au total, environ 120 compétitions sont envisagées, avec une règle affichée : s'appuyer sur les infrastructures existantes, rénovées si nécessaire.",
-   "Côté argent, le budget global est estimé à environ 2,2 milliards de francs, étalés sur dix ans et financés principalement par des fonds privés. Les recettes attendues viennent notamment des sponsors, des billets, des produits dérivés et d'une contribution du CIO.",
-   "Les 200 millions fédéraux ont des destinations précises : 80 millions pour d'autres charges de l'organisateur, dont les sites de compétition, 60 millions pour les Jeux paralympiques, 50 millions pour réduire le prix des transports publics des spectateurs et 10 millions de réserve. La sécurité assurée par la Confédération vient en plus : elle est estimée entre 40 et 80 millions.",
-   "Une condition compte particulièrement pour les contribuables vaudois : les cantons et les communes doivent apporter au moins autant que la Confédération, soit au moins 200 millions à eux tous. La part de Vaud et de Lausanne ne ressort pas des documents que nous avons consultés. La répartition entre les cantons qui accueillent des épreuves et les autres doit encore être fixée, selon le Département fédéral de la défense, de la protection de la population et des sports.",
-   "En cas de déficit, la Confédération ne garantit rien. L'association organisatrice prévoit une garantie privée de 200 millions, soit environ 10 % des coûts, ainsi qu'une réserve budgétaire.",
-   "Ce dossier arrive après plusieurs échecs. Les Grisons ont rejeté une candidature en 2013 puis une autre en 2017, et le Valais a enterré « Sion 2026 » dans les urnes en 2018. La Suisse n'a plus accueilli de Jeux d'hiver depuis Saint-Moritz, en 1948. Depuis fin 2023, elle bénéficie d'un « dialogue privilégié » avec le CIO : jusqu'à fin 2027, elle peut préparer son projet sans concurrent.",
-   "C'est précisément ce calendrier qui a pesé contre un vote national. Selon le Conseil fédéral et l'Office fédéral du sport, un scrutin aurait risqué de n'intervenir qu'après cette fenêtre. L'UDC, le PS et les Verts ont contesté cette approche et réclamé un vote national, même si le débat au National a montré des partis divisés. A Lausanne, les Vert-e-s réclamaient déjà un vote populaire en décembre 2023, en soulevant aussi les questions de climat, de neige artificielle, de coûts et de transports.",
-   "Les partisans défendent au contraire un projet sobre, sans nouvelles constructions ni village olympique, capable de renforcer l'image du pays. Au National, des élus ont aussi fait valoir que cantons et communes pourraient encore se prononcer. Les sources consultées ne mentionnent toutefois aucune date de votation dans le canton de Vaud.",
-   "Ce que ça change pour vous, dans l'immédiat : rien dans votre quotidien. Mais trois points méritent d'être suivis : le montant demandé aux collectivités vaudoises, la manière dont il sera décidé, et ce que prévoira précisément le programme lausannois, qui reste une planification susceptible d'évoluer.",
-   "La suite se jouera vite. L'association doit finaliser son dossier avec le CIO, qui devrait se prononcer lors de sa session du printemps 2027. Si la réponse est positive, Lausanne, siège du CIO depuis 1915, aurait une dizaine d'années pour préparer sa soirée d'ouverture."
-  ],
-  "sources": [
-   {
-    "name": "DDPS – Le Parlement approuve 200 millions de francs pour les JO 2038",
-    "url": "https://www.vbs.admin.ch/fr/parlement-jeux-olympiques-et-paralympiques-hiver-2038"
-   },
-   {
-    "name": "Office fédéral du sport – Jeux olympiques et paralympiques d'hiver 2038",
-    "url": "https://www.baspo.admin.ch/fr/jeux-olympiques-et-paralympiques-dhiver-2038-en-suisse"
-   },
-   {
-    "name": "Conseil fédéral – communiqué du 22 juin 2026",
-    "url": "https://www.admin.ch/fr/newnsb/7iIRMEMkv2BfWdt_xR7-3"
-   },
-   {
-    "name": "Radio Lac (Keystone-ATS) – Pas de vote populaire sur les JO 2038",
-    "url": "https://www.radiolac.ch/actualite/suisse/pas-de-vote-populaire-sur-lorganisation-des-jo-dhiver-2038/"
-   },
-   {
-    "name": "Blick (ATS) – débat au Conseil national",
-    "url": "https://www.blick.ch/fr/sport/jeux-olympiques/jeux-olympiques-de-2038-la-suisse-fait-un-pas-decisif/sw0twjc"
-   },
-   {
-    "name": "Blick – Ce qu'il faut savoir sur les Jeux d'hiver 2038",
-    "url": "https://www.blick.ch/fr/sport/jeux-olympiques/ce-quil-faut-savoir-sur-les-jeux-dhiver-2038-en-suisse/w2cr3fs"
-   },
-   {
-    "name": "Dicolympique – Suisse 2038, la phase politique d'abord",
-   "url": "https://www.dicolympique.fr/suisse-2038-la-phase-politique-dabord/"
+    "slug": "subsides-assurance-maladie-vaud-2027-limite-fortune-130000-260000-francs-demande",
+    "title": "Primes maladie : dès janvier, trop d'épargne fera perdre le subside aux Vaudois",
+    "category": "Société",
+    "date": "2026-12-05",
+    "summary": "Dès le 1er janvier 2027, une fortune mobilière supérieure à 130 000 francs (personne seule) ou 260 000 francs (couple) exclut du subside vaudois. Qui est concerné, comment l'aide se calcule et quand déposer sa demande.",
+    "body": [
+      "Un compte épargne bien garni pourra bientôt fermer la porte du subside, même avec un revenu modeste. Dès le 1er janvier 2027, le canton de Vaud refuse l'aide au paiement des primes d'assurance-maladie aux ménages dont la fortune mobilière dépasse un plafond : 130 000 francs pour une personne seule ou une famille monoparentale, 260 000 francs pour un couple, avec ou sans enfants.",
+      "La règle figure dans la notice 2027 de l'Office vaudois de l'assurance-maladie (OVAM) et dans l'arrêté sur les subsides, adopté par le Conseil d'État le 7 octobre. Au-delà du seuil, c'est tout le ménage qui est écarté.",
+      "Ce qui compte comme fortune",
+      "La fortune « mobilière » ne se limite pas aux comptes bancaires et postaux. L'arrêté vise aussi les titres et autres placements, les billets et métaux précieux, les véhicules, les chevaux, les collections, les bijoux, les bateaux, les tableaux et les « autres fortunes » inscrites dans la décision de taxation. Les jeunes adultes en formation, au sens de la réglementation, ne comptent pas comme des adultes pour fixer le plafond.",
+      "Passer sous la limite ne signifie pas que la fortune est ignorée. Au-delà d'une franchise de 60 000 francs pour une personne seule, ou 120 000 francs pour un couple, un quinzième de la fortune s'ajoute au revenu pris en compte. Pour le logement principal, une franchise particulière allant jusqu'à 300 000 francs s'applique.",
+      "Un contexte de primes en hausse",
+      "Le changement arrive alors que la facture grimpe encore. Les primes vaudoises augmentent en moyenne de 3,5 % en 2027, a annoncé le canton fin septembre. Il évoque la hausse des coûts des prestations, les nouveaux médicaments et traitements ainsi que le vieillissement de la population.",
+      "Les subsides pèsent lourd dans le quotidien : à fin août 2026, un peu plus de 310 000 personnes en bénéficiaient, soit environ 37 % des assurés du canton. Le Conseil d'État présente ce système comme un moyen de protéger le pouvoir d'achat de nombreux ménages, classe moyenne comprise.",
+      "Deux aides différentes",
+      "Le subside ordinaire dépend du « revenu déterminant », un montant calculé à partir de la taxation, avec des ajouts et des déductions. Ce n'est donc pas votre salaire brut. Cette aide s'arrête au-delà de 50 000 francs pour une personne seule de 26 ans ou plus, de 69 000 francs pour un ménage avec enfants à charge et de 72 500 francs pour un couple sans enfant. Pour une personne seule de 26 ans ou plus, elle atteint au maximum 331 francs par mois.",
+      "S'y ajoute le subside spécifique, lorsque les primes dépassent 10 % du revenu déterminant, après l'aide ordinaire. Attention : le calcul retient au maximum une prime de référence, pas forcément la prime réellement facturée.",
+      "La notice donne l'exemple d'une famille lausannoise de quatre personnes, avec un revenu déterminant de 76 000 francs et 18 600 francs de primes annuelles. Le canton n'en retient que 17 400 francs. La famille reçoit 3312 francs de subside ordinaire et 6488 francs de subside spécifique, soit 9800 francs au total. Il lui reste 8800 francs à payer sur l'année.",
+      "Ce que ça change dans la région",
+      "Les primes de référence varient selon la région. Lausanne, l'Ouest lausannois et La Côte sont en région 1 ; Cossonay et le Gros-de-Vaud en région 2. Pour une personne seule d'au moins 26 ans, dans la tranche de revenu la plus basse prévue pour ce calcul, la référence est de 580 francs par mois en région 1, contre 543 francs en région 2. La notice ne nomme pas Morges : vérifiez votre région auprès de l'agence d'assurances sociales.",
+      "Si vous êtes proche des plafonds, reprenez votre dernière décision de taxation et additionnez les éléments de fortune mobilière. Autre condition à connaître : le subside peut être refusé à une personne seule qui choisit de travailler à moins de 80 %, ou à un couple sans enfant, ou avec des enfants de 15 ans et plus, qui choisit de travailler à moins de 160 % au total.",
+      "Les dates à retenir",
+      "Pour une nouvelle demande, le droit commence le premier jour du deuxième mois qui suit le dépôt. Un dossier déposé en décembre ouvre donc, s'il est accepté, un droit dès le 1er février 2027 ; en janvier, dès le 1er mars. Chaque mois d'attente peut coûter cher. Les bénéficiaires du revenu d'insertion ou des prestations complémentaires AVS/AI suivent une règle différente.",
+      "La demande se fait en ligne sur vd.ch/ovam ou auprès de l'agence d'assurances sociales de votre région, qui aide gratuitement. Le canton met d'ailleurs en garde contre des services payants frauduleux.",
+      "Vous touchez déjà un subside ? Tout changement de revenu, de fortune ou de composition du ménage doit être signalé sans retard. À défaut, le canton peut réclamer les montants perçus à tort."
+    ],
+    "sources": [
+      {
+        "name": "État de Vaud (OVAM) – Notice explicative « Les subsides 2027 »",
+        "url": "https://www.vd.ch/fileadmin/user_upload/themes/social/Prestations__assurance_et_soutien/Assurance_maladie/Subside/Notice_explicative_2027.pdf"
+      },
+      {
+        "name": "État de Vaud – Arrêté concernant les subsides 2027",
+        "url": "https://www.vd.ch/fileadmin/user_upload/themes/social/Prestations__assurance_et_soutien/Assurance_maladie/Subside/Arr%C3%AAt%C3%A9_subsides_2027_-_publi%C3%A9.pdf"
+      },
+      {
+        "name": "État de Vaud – Séance du Conseil d'État du 7 octobre 2026",
+        "url": "https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/seance/1033002"
+      },
+      {
+        "name": "État de Vaud – Primes d'assurance-maladie 2027",
+        "url": "https://www.vd.ch/actualites/actualite/news/26662-les-primes-dassurance-maladie-vont-augmenter-de-35-en-moyenne-en-2027"
+      }
+    ],
+    "author": "Mauricio Montero",
+    "motif": "chart"
   },
   {
-   "name": "Vert-e-s lausannois-es – interpellation de décembre 2023",
-    "url": "https://vert-e-s-vd.ch/lausanne/blog/intervention-communale/des-jeux-olympiques-en-suisse-et-a-lausanne-lepreuve-de-democratie-directe-a-t-elle-disparu-du-programme"
-   }
-  ],
-  "author": "Jean-François Rossel",
-  "motif": "mountain"
- },
+    "slug": "festivals-vaudois-etude-110-millions-retombees-paleo-montreux-jazz-fete-tulipe-morges",
+    "title": "Paléo, Montreux Jazz, Tulipe de Morges : ce que neuf festivals rapportent vraiment aux régions vaudoises",
+    "category": "Économie",
+    "date": "2026-12-04",
+    "summary": "Une étude inédite chiffre à environ 110 millions de francs les retombées de neuf grands événements vaudois dans leurs régions. Ce que mesure ce montant, qui en profite et ce qu'il ne dit pas.",
+    "body": [
+      "Un festival, ce n'est pas seulement une scène et quelques soirées réussies. C'est aussi des tables occupées, des chambres réservées et des salaires versés autour du site. Ce vendredi 4 décembre à Lausanne, le Canton et Vaud Promotion ont mis un chiffre sur cet effet : environ 110 millions de francs de retombées pour les régions qui accueillent neuf grands événements vaudois, et l'équivalent d'environ 700 emplois à plein temps.",
+      "Qui a été passé au crible",
+      "L'échantillon va bien au-delà de la musique : Paléo, Montreux Jazz, Visions du Réel, Montreux Comedy, Athletissima, le Prix de Lausanne, Avenches Tattoo, le Festival international de ballons et, pour la région morgienne, la Fête de la Tulipe. Ils se répartissent dans six régions et sur les quatre saisons.",
+      "Réalisée par la société lausannoise bloomUp sur les éditions 2025-2026, l'étude a été souhaitée par les festivals eux-mêmes et pilotée par Vaud Promotion, avec le soutien du service cantonal de promotion de l'économie. Selon la conseillère d'État Isabelle Moret, c'est la première fois que la contribution de neuf grands festivals à l'économie régionale est chiffrée.",
+      "Les chiffres, sans les confondre",
+      "Premier montant : environ 240 millions de francs de dépenses liées aux événements. Il additionne ce que les visiteurs dépensent hors billets (168,4 millions) et les charges des organisateurs hors salaires (71,9 millions). Tout cet argent n'est pas pour autant nouveau pour la région.",
+      "Les 110 millions mesurent autre chose : les revenus générés dans les régions hôtes grâce aux festivals. On y trouve 32,5 millions de salaires directs versés à des résidents et environ 77 millions de revenus indirects et induits, c'est-à-dire ce qui circule ensuite chez les fournisseurs et dans la consommation des ménages. Il ne s'agit ni d'un chiffre d'affaires ni d'un bénéfice, et les deux montants ne s'additionnent pas.",
+      "Quant aux 700 emplois, il s'agit d'un volume de travail exprimé en pleins temps sur une année, et non de 700 postes créés. La synthèse en attribue 456 à l'économie locale, grâce aux dépenses du public, et 248 aux organisations.",
+      "Restaurants et hôtels en première ligne",
+      "Parmi l'argent nouveau apporté par les visiteurs, la restauration capte 34 % et l'hébergement 23 %. Viennent ensuite les transports (16 %), les loisirs en dehors du festival (14 %) et les achats divers (13 %).",
+      "La nuit sur place change tout. La dépense médiane atteint 518 francs pour une personne qui dort hors de chez elle, contre 145 francs pour une visite à la journée. La médiane est la valeur du milieu, moins sensible aux extrêmes qu'une moyenne.",
+      "Le public vient aussi de loin : plus de deux visiteurs sur trois n'habitent pas la région hôte, et près d'un sur deux vient de l'extérieur du canton. Au total, les neuf rendez-vous cumulent 1,34 million de présences, pour environ 562 000 visiteurs uniques estimés.",
+      "Ce que ça change pour les habitants",
+      "Pour un restaurateur, un hôtelier ou un commerçant, l'étude indique où se situe le potentiel : retenir le public une soirée ou une nuit de plus. Plus de 480 commerces et entreprises locaux sont déjà impliqués dans ces manifestations, selon le communiqué.",
+      "Plus de 100 partenariats associatifs sont recensés, et les bénévoles ont déclaré plus de 180 000 heures de travail, soit près de 100 pleins temps. La synthèse les valorise à environ 7,3 millions de francs, au tarif de 40 francs l'heure. Côté mobilité, la part du public venu en transports publics ou en mobilité douce varie fortement, de 11 % à 79 % selon l'événement.",
+      "Des limites à garder en tête",
+      "L'État qualifie son estimation de prudente : seules comptent les dépenses qui n'auraient pas eu lieu dans la région sans le festival. La prudence reste néanmoins de mise. Les données des organisateurs n'ont pas été auditées et les 4050 réponses de visiteurs ne forment pas forcément un échantillon représentatif.",
+      "Surtout, les 110 millions ne sont pas un gain net pour le canton. Un Lausannois qui dépense à Nyon compte comme un apport pour la région nyonnaise, pas comme de l'argent neuf pour Vaud. L'étude ne mesure pas non plus le rendement des subventions.",
+      "Les réactions et la suite",
+      "Seuls des résultats globaux ont été présentés, chaque festival recevant ses propres données, pour éviter de les mettre en concurrence. Le patron du Montreux Jazz, Mathieu Jaton, y voit la preuve que les organisateurs sont « de véritables acteurs touristiques », tout en appelant à lire les moyennes avec prudence, rapporte Keystone-ATS. Pour Daniel Rossellat, patron de Paléo, les retombées réelles sont même plus larges : faute d'hôtels suffisants à Nyon, des festivaliers logent ailleurs, notamment à Genève.",
+      "Et maintenant ? Le Canton veut inscrire la démarche dans la durée et appliquer la méthode à d'autres festivals vaudois. Aucun calendrier n'a été annoncé. La synthèse est en ligne sur le site de l'État."
+    ],
+    "sources": [
+      {
+        "name": "État de Vaud – Communiqué : neuf grands festivals génèrent environ 110 millions de francs de retombées (04.12.2026)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/neuf-grands-festivals-generent-environ-110-millions-de-francs-de-retombees-economiques-dans-les-regions-vaudoises"
+      },
+      {
+        "name": "bloomUp / Vaud Promotion – Synthèse de l'étude d'impact des festivals vaudois, éditions 2025–2026",
+        "url": "https://www.vd.ch/fileadmin/user_upload/accueil/fichiers_pdf/2026_d%C3%A9cembre_actus/Synthese_EtudeImpactFestivalsVaudois.pdf"
+      },
+      {
+        "name": "LFM / Keystone-ATS – Une étude évalue les retombées des grands festivals vaudois (04.12.2026)",
+        "url": "https://www.lfm.ch/actualite/culture/une-etude-evalue-les-retombees-des-grands-festivals-vaudois/"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "festival"
+  },
+  {
+    "slug": "lausanne-samedi-5-decembre-2026-tram-en-fete-manifestation-bo-noel-match-guide-circulation",
+    "title": "Tram gratuit, cortège, Bô Noël et match : comment traverser Lausanne ce samedi 5 décembre",
+    "category": "Mobilité",
+    "date": "2026-12-04",
+    "summary": "Quatre rendez-vous se superposent samedi à Lausanne et la police annonce des déviations. Horaires, rues concernées et conseils pour organiser votre journée.",
+    "body": [
+      "Si vous comptiez descendre en ville ce samedi sans regarder l'heure, mieux vaut changer de plan. Le 5 décembre, Lausanne cumule la fête du nouveau tram, une manifestation au centre, l'affluence de Bô Noël et un match de football en soirée à la Pontaise. Dans un avis publié jeudi, la Ville prévient que la foule sera importante et que la police devra dévier la circulation. Son conseil : privilégier les transports publics.",
+      "Le cortège : de Chauderon à la place du Tunnel",
+      "Le rassemblement est annoncé dès 14 h à la place Chauderon. Le parcours emprunte ensuite la rue des Terreaux, le Grand-Pont, la rue Pépinet, la rue Centrale et la rue Saint-Martin, avant la placette puis la place du Tunnel, point d'arrivée.",
+      "L'avis de la Ville n'indique ni l'organisateur, ni le motif, ni l'heure de fin. Il ne détaille pas non plus les lignes de bus touchées. Impossible donc de savoir à l'avance à quel moment chaque rue sera de nouveau praticable. Si vous devez passer par ce secteur l'après-midi, prévoyez de la marge et contrôlez votre trajet juste avant de partir.",
+      "Le tram : parade dès 11 h, trajets offerts de 13 h à 17 h",
+      "C'est le rendez-vous attendu de la journée. La fête se tient notamment place de l'Europe, au Flon, avec une grande parade artistique dès 11 h, avant l'inauguration officielle. Des animations et des points de découverte sont aussi prévus le long de la ligne.",
+      "De 13 h à 17 h, le public pourra monter gratuitement dans le tram, entre Lausanne-Flon et Renens-Gare. C'est un avant-goût : une fois la fête passée, il faudra patienter jusqu'au dimanche 13 décembre, jour du changement d'horaire, pour embarquer de nouveau.",
+      "Ce qui change vraiment le 13 décembre",
+      "Après des années de chantier, et avec l'autorisation de l'Office fédéral des transports, la nouvelle ligne portera le numéro 5. Elle compte dix arrêts à Lausanne, Prilly et Renens, pour un trajet d'environ un quart d'heure. Les rames passeront d'abord toutes les dix minutes, puis toutes les six minutes dans le courant de 2027. Chacune mesure 45 mètres et peut transporter environ 300 personnes. Les Transports publics de la région lausannoise (tl) estiment la fréquentation à 13 millions de voyageurs la première année.",
+      "Le réseau de bus s'adapte au même moment. La ligne 19 sera supprimée, la ligne 17 ne circulera plus qu'entre Renens et Villars-Sainte-Croix (Croix-Péage), et les lignes 7 et 18 emprunteront la voie du tram entre Galicien et la halle de Sébeillon. Si l'une d'elles fait partie de vos trajets quotidiens, vérifiez votre correspondance avant le lundi 14.",
+      "Bô Noël : les horaires du samedi",
+      "La douzième édition de Bô Noël, ouverte depuis le 20 novembre et jusqu'au 31 décembre, ajoute son public à celui de la journée. Le samedi, les chalets de restauration ouvrent de 11 h à 23 h et les chalets boutiques de 11 h à 20 h. Les organisateurs recommandent toutefois de vérifier les horaires propres à chaque lieu.",
+      "Deux spectacles de la série « Samedis en fête » sont programmés à 17 h et 18 h 30, dans le secteur de la place Pépinet et de la rue Centrale. Ces deux endroits figurent aussi sur le trajet du cortège de l'après-midi : un détail à garder en tête si vous venez en famille.",
+      "Vous cherchez un sapin ? Le marché de la place de la Riponne est ouvert tous les jours de 8 h 30 à 19 h jusqu'au 24 décembre.",
+      "En soirée, direction la Pontaise",
+      "Le Stade-Lausanne-Ouchy reçoit le FC Winterthour au stade olympique de la Pontaise. Selon le programme publié par le club zurichois, le coup d'envoi sera donné à 18 h. Les spectateurs se déplaceront ainsi au moment où le centre accueille encore les visiteurs des marchés de Noël.",
+      "Nos conseils pour organiser la journée",
+      "Pour profiter du tram gratuit, visez la plage de 13 h à 17 h, en sachant qu'elle chevauche le début du rassemblement à Chauderon, non loin du Flon. Pour la parade, arrivez avant 11 h.",
+      "Pour des achats au centre, la matinée permet d'éviter le cortège, attendu dès 14 h. Les chalets n'ouvrent cependant qu'à 11 h.",
+      "Dans tous les cas, laissez si possible la voiture à la maison et consultez les informations des tl le jour même : des déviations peuvent modifier un itinéraire habituel.",
+      "Enfin, un réflexe à prendre dès samedi, surtout avec des enfants : les tl rappellent que le tram est toujours prioritaire, y compris face aux piétons. Regardez des deux côtés avant de traverser la voie."
+    ],
+    "sources": [
+      {
+        "name": "Ville de Lausanne – Samedi 5 décembre 2026 : perturbations de circulation au centre-ville (03.12.2026)",
+        "url": "https://www.lausanne.ch/applications/actualites/index.php?actu_id=91530"
+      },
+      {
+        "name": "tl / Ville de Lausanne – Communiqué sur la mise en exploitation du tramway (13.11.2026)",
+        "url": "https://www.lausanne.ch/applications/actualites/Next/serve.php?id=18192"
+      },
+      {
+        "name": "Tramway lausannois – Le tram en fête, le 5 décembre",
+        "url": "https://tramway-lausannois.ch/"
+      },
+      {
+        "name": "Bô Noël – Informations et horaires",
+        "url": "https://bo-noel.ch/informations/"
+      },
+      {
+        "name": "Bô Noël – Samedis en fête",
+        "url": "https://bo-noel.ch/samedis-en-fete/"
+      },
+      {
+        "name": "Ville de Lausanne – Marchés de Noël et marché des sapins",
+        "url": "https://www.lausanne.ch/vie-pratique/economie-et-commerces/marches-et-commerce-itinerant/marches-lausannois/marche-de-noel.html"
+      },
+      {
+        "name": "FC Winterthur – Stade-Lausanne-Ouchy contre Winterthour, 5 décembre",
+        "url": "https://fcwinterthur.ch/match/2026-2027/16/FC-Stade-Lausanne-Ouchy-vs-FC-Winterthur"
+      }
+    ],
+    "author": "Mauricio Montero",
+    "motif": "tram"
+  },
+  {
+    "slug": "budget-vaud-2027-premiers-amendements-ecole-unil-hep-grand-conseil-2-decembre",
+    "title": "Budget vaudois 2027 : au premier test, les députés refusent la rallonge pour l'école et les hautes écoles",
+    "category": "Société",
+    "date": "2026-12-04",
+    "summary": "Mercredi, le Grand Conseil est entré en matière sur le budget 2027 puis a écarté les premiers amendements de la gauche pour l'école, l'UNIL et la HEP. Rien n'est encore définitif : le vote final est visé au plus tard le 22 décembre.",
+    "body": [
+      "Pas un franc de plus pour les amendements phares de la gauche sur l'école. Mercredi 2 décembre, au terme d'une longue séance, le Grand Conseil vaudois a rendu ses premiers arbitrages sur le budget 2027 et suivi pour l'essentiel le Conseil d'État sur la formation.",
+      "La journée a commencé par l'entrée en matière, c'est-à-dire l'accord pour examiner le texte. Selon Le Courrier, elle a passé par 115 voix contre 12, avec 6 abstentions. Les députés se sont ensuite attaqués au Département de l'enseignement et de la formation professionnelle, le seul examiné ce jour-là.",
+      "Trois demandes de moyens supplémentaires ont été refusées, d'après l'agence Keystone-ATS : 10 millions de francs pour engager des enseignants à l'école obligatoire, 6 millions pour les classes de 1P et 2P, soit les deux premières années, et 3,7 millions pour le postobligatoire. Ensemble, elles représentaient 19,7 millions.",
+      "Le ministre de la formation, Frédéric Borloz, a fait valoir que le projet renforce déjà les moyens de l'école. De son côté, le Conseil d'État annonçait en septembre 135,8 postes à plein temps au titre de l'adaptation des ressources d'enseignement, de formation et de pédagogie, contre 240,4 au budget 2026. Il prévoyait aussi de pérenniser 123,6 postes d'enseignants liés à l'accueil des élèves ukrainiens, jusqu'ici financés par des crédits supplémentaires.",
+      "Les hautes écoles n'ont pas été épargnées. Les différentes économies proposées par le gouvernement ont été acceptées malgré les protestations de la gauche. Un amendement de 20 millions, destiné à relever les subventions à l'Université de Lausanne (UNIL), à la Haute école pédagogique (HEP) et aux hautes écoles spécialisées cantonales, a été rejeté par le PLR, l'UDC et les Vert'libéraux.",
+      "La gauche estime que ces mesures pèseront lourdement sur ces établissements et leurs étudiants. Frédéric Borloz dit partager les inquiétudes concernant l'UNIL, mais évoque un cap difficile à passer. Sa formule : « On ne coupe pas, on donne un peu moins. »",
+      "Pour comprendre la tension, il faut revenir à l'automne. Le 14 septembre, le gouvernement présentait un budget avec 13,2 milliards de francs de charges, 12,9 milliards de revenus et un déficit d'environ 356 millions. Les charges progressaient de 3,7 % par rapport au budget 2026.",
+      "Le 27 septembre, la population a accepté l'initiative dite des 12 % sur la baisse des impôts. Le Conseil d'État chiffre la perte à 272 millions de francs par an dès 2027. Pour la compenser, il a proposé le 7 octobre 100 millions de mesures d'économie et 172 millions de revenus supplémentaires, dont une tranche supplémentaire de la Banque nationale suisse.",
+      "La contestation a suivi. Le 24 novembre, une nouvelle manifestation a traversé Lausanne à l'appel des syndicats SSP et SUD : environ 4000 personnes selon le décompte de Keystone-ATS, près de 5000 selon la police, 8000 selon le SSP. Les syndicats demandent de puiser dans les réserves et les revenus extraordinaires plutôt que de couper.",
+      "Au Parlement, la fracture est nette. Au premier jour des débats, la droite décrivait un problème de charges, la gauche un manque de recettes. Mercredi, une majoration de 12 % de l'impôt sur les gains immobiliers, réclamée par la gauche, a été refusée.",
+      "Tout n'est pas allé dans le sens du gouvernement pour autant. Sa proposition de réduire la part des communes sur ce même impôt a échoué : elle leur aurait coûté 12,5 millions de francs. Tous partis confondus, les députés ont aussi maintenu les subventions pour l'entretien de certains tronçons de cours d'eau, dits « non corrigés », et des dessertes forestières communales.",
+      "Ce que ça change pour vous ? Pour les familles, élèves et étudiants, les renforts réclamés par la gauche ne figurent pas dans le texte à ce stade. Les documents consultés ne permettent pas de dire comment les économies se traduiront classe par classe ou faculté par faculté. Pour les communes, notamment rurales, deux subventions d'entretien sont préservées et la ponction de 12,5 millions est écartée pour l'instant.",
+      "Ces décisions relèvent en effet du premier débat : le budget n'est pas adopté. Le chantier reste vaste, avec 179 amendements annoncés avant l'ouverture des discussions, auxquels d'autres se sont ajoutés.",
+      "Les travaux se poursuivent les mardis et mercredis des prochaines semaines. Le Grand Conseil vise un vote final au plus tard le mardi 22 décembre. L'issue reste ouverte : en novembre, la Commission des finances avait recommandé, par 8 voix contre 7, de refuser le budget lors du vote final. Une entrée en matière largement acceptée ne garantit donc pas un oui au bout du compte."
+    ],
+    "sources": [
+      {
+        "name": "Keystone-ATS / blue News – Budget vaudois : la droite suit le Conseil d'État sur l'école (02.12.2026)",
+        "url": "https://www.bluewin.ch/fr/infos/suisse/budget-vaudois-la-droite-suit-le-conseil-d-etat-sur-l-cole-li.3695762"
+      },
+      {
+        "name": "Le Courrier – Budget 2027 : début du bras de fer (02.12.2026)",
+        "url": "https://lecourrier.ch/2026/12/02/budget-2027-debut-du-bras-de-fer/"
+      },
+      {
+        "name": "État de Vaud – Projet de budget 2027 (14.09.2026)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-presente-un-projet-de-budget-2027-rigoureux-affichant-une-croissance-contenue-des-charges"
+      },
+      {
+        "name": "État de Vaud – Mise en œuvre de l'initiative des 12 % (07.10.2026)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/mise-en-oeuvre-de-linitiative-des-12"
+      },
+      {
+        "name": "Keystone-ATS / LFM – Les députés vaudois lancent les débats budgétaires (01.12.2026)",
+        "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/les-deputes-vaudois-lancent-les-debats-budgetaires/"
+      },
+      {
+        "name": "Frapp – Des milliers de manifestants à Lausanne (24.11.2026)",
+        "url": "https://frapp.ch/fr/articles/stories/des-milliers-de-manifestants-a-lausanne-1"
+      },
+      {
+        "name": "État de Vaud – La COFIN recommande un refus en vote final (19.11.2026)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/projet-du-budget-2027-la-cofin-a-termine-ses-travaux-et-recommande-un-refus-en-vote-final"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "parliament"
+  },
+  {
+    "slug": "morges-velostation-400-places-gare-4-535-millions-second-debat-conseil-communal",
+    "title": "Morges : la vélostation à 4,5 millions sous la gare devra repasser au Conseil communal",
+    "category": "Mobilité",
+    "date": "2026-12-03",
+    "summary": "Le projet de 400 places pour vélos sous la place de la Gare n'est pas bouclé : un second débat sera nécessaire. Coût, financements, accès payant et calendrier : voici ce qui est sur la table.",
+    "body": [
+      "Quatre cents vélos à l'abri sous la place de la Gare de Morges : le projet attendra encore. Réuni mercredi 2 décembre, le Conseil communal a longuement débattu du crédit de 4,535 millions de francs. Selon le Journal de Morges, un second débat sera nécessaire. Le dossier n'est donc pas bouclé.",
+      "Le projet, tel que la Municipalité l'a présenté, prévoit 400 places accessibles au public : 360 pour des vélos standards et 40 pour des vélos cargo. Les usagers y trouveraient des supports sur deux niveaux, une station de réparation et de gonflage, ainsi que des casiers, dont certains permettraient de recharger une batterie.",
+      "L'accès serait contrôlé, avec vidéosurveillance, et possible 24 heures sur 24, tous les jours. Il faudrait un abonnement à l'année, au mois ou à la semaine, ou alors un accès à la journée.",
+      "L'idée ne date pas d'hier. La mesure figurait déjà en 2012 dans le Projet d'agglomération Lausanne-Morges (PALM), le programme qui coordonne l'urbanisation et les transports de la région. Le plan partiel d'affectation du secteur Morges Gare-Sud a été adopté en 2014. Un avant-projet a ensuite été développé dès 2023 avec les CFF, et l'association Pro Vélo a été consultée.",
+      "La mise à l'enquête, en juin 2024, a suscité quatre oppositions, dont une a été retirée en 2025. Le permis a été délivré en mars 2026. La Municipalité a adopté sa demande de crédit le 24 août, avant de la transmettre au Conseil communal en septembre.",
+      "Ses arguments : encourager les habitants à préférer le vélo à la voiture, faciliter la combinaison entre vélo et transports publics, mieux protéger les deux-roues contre le vol et libérer de la place en surface pour des espaces publics plus calmes.",
+      "Les 4,535 millions, toutes taxes comprises, ne seraient pas entièrement à la charge de Morges. Les CFF doivent verser un forfait de 750 000 francs et la Confédération, au titre du PALM, au maximum 920 000 francs. Après ces deux apports, soit 1,67 million, il reste 2,865 millions. Le préavis mentionne aussi 150 000 francs tirés d'un fonds lié au secteur Gare-Sud, destinés aux aménagements paysagers provisoires en surface.",
+      "Dans le détail, le poste le plus lourd concerne les travaux préparatoires et l'excavation, à 1,375 million. Viennent ensuite le gros œuvre, à 916 000 francs, et les honoraires, à 833 000 francs.",
+      "Et une fois ouverte ? La Ville estime les frais d'exploitation à 50 500 francs par an : entretien technique, eau et électricité, prestations confiées à l'extérieur. En face, elle attend environ 45 000 francs de recettes d'abonnements par année en régime de croisière. Le préavis juge que l'équipement devrait être proche de l'équilibre.",
+      "Cette comparaison ne comprend toutefois pas le coût de l'investissement. L'amortissement sur 30 ans représente 151 167 francs par an, auxquels le préavis ajoute 20 853 francs de charge d'intérêts. Le crédit serait financé par l'emprunt, dans une ville qui annonce un déficit de 10,7 millions au budget 2027.",
+      "Ce que ça change pour vous : rien dans l'immédiat. Si le crédit est accepté, les pendulaires disposeraient d'un stationnement fermé et surveillé près des trains. Il ne serait pas gratuit pour autant. Les tarifs ne sont pas encore fixés : la Ville veut s'appuyer sur ceux des autres vélostations de l'arc lémanique et les préciser dans les prochains mois. Le chantier impliquerait aussi de déplacer huit places de taxis et une place réservée aux personnes à mobilité réduite au sud des escaliers de la gare.",
+      "La vélostation s'inscrit dans un secteur en pleine transformation. Les CFF devaient lancer le 1er décembre la construction du nouveau bâtiment voyageurs, selon la Ville. Une deuxième phase est prévue dans la seconde quinzaine de janvier 2027, avec un nouveau plan de circulation qui doit maintenir les transports publics régionaux, les taxis et les livraisons. L'accès aux quais reste possible par l'entrée principale.",
+      "Pour la vélostation elle-même, le calendrier présenté en août prévoyait une signature de la convention de cofinancement en décembre 2026, un début des travaux durant l'hiver 2026-2027, environ deux ans et demi de chantier et une mise en service à la fin de 2028. Ces échéances supposent le feu vert au crédit.",
+      "La prochaine étape est donc le second débat au Conseil communal. Les sources consultées n'en précisent pas la date et ne permettent pas de détailler les positions des groupes politiques : nous y reviendrons lorsqu'elles seront connues."
+    ],
+    "sources": [
+      {
+        "name": "Ville de Morges – Préavis N° 21/9.26 sur la vélostation",
+        "url": "https://www.morges.ch/media/document/3/preavis-21-2-9-26-velostation-demande-credit.pdf"
+      },
+      {
+        "name": "Ville de Morges – Le Conseil communal du 2 décembre 2026",
+        "url": "https://www.morges.ch/actualites/le-conseil-communal-du-2-decembre-2026-214480"
+      },
+      {
+        "name": "Journal de Morges – La méga vélostation morgienne fera encore débat",
+        "url": "https://journaldemorges.ch/actualite/politique/la-mega-velostation-morgienne-fera-encore-debat/"
+      },
+      {
+        "name": "Ville de Morges – Chantier sur la place de la Gare",
+        "url": "https://www.morges.ch/actualites/prochaine-ouverture-de-chantier-sur-la-place-de-la-gare-214075"
+      }
+    ],
+    "author": "Mauricio Montero",
+    "motif": "velo",
+    "image": "morges-velostation-gare.jpg",
+    "image_credit": "Illustration générée par IA"
+  },
+  {
+    "slug": "jo-hiver-2038-lausanne-ceremonie-ouverture-parlement-200-millions-sans-vote-populaire",
+    "image": "jo-2038-lausanne-hiver.jpg",
+    "image_credit": "Illustration générée par IA",
+    "title": "JO 2038 : Berne débloque 200 millions, et Lausanne se rapproche de la cérémonie d'ouverture",
+    "category": "Sport",
+    "date": "2026-12-03",
+    "summary": "Le Parlement soutient les Jeux d'hiver 2038 sans vote populaire national. Lausanne accueillerait l'ouverture et deux disciplines, mais la facture vaudoise reste à préciser.",
+    "body": [
+      "En 2038, une cérémonie d'ouverture des Jeux olympiques d'hiver pourrait se tenir à Lausanne. L'hypothèse a pris un sérieux relief cette semaine : mercredi 2 décembre, le Conseil des Etats a soutenu à l'unanimité une contribution fédérale de 200 millions de francs au maximum pour les Jeux olympiques et paralympiques d'hiver. Le Conseil national l'avait déjà acceptée le 1er octobre, par 137 voix contre 40.",
+      "Le peuple suisse ne votera pas. Le 1er octobre, le National a refusé, par 106 voix contre 78, de soumettre le projet au référendum. Jeudi 3 décembre, il a encore accepté tacitement d'imposer une transparence totale sur les prestations financières. Selon l'agence Keystone-ATS, le dossier est désormais « sous toit » à Berne. Cela ne signifie pas que les Jeux sont attribués : la décision appartient au Comité international olympique (CIO).",
+      "Pour Lausanne, l'enjeu est concret. Dans la planification actuelle, la capitale vaudoise accueillerait la cérémonie d'ouverture, la cérémonie de clôture revenant à Berne. Deux disciplines olympiques lui sont attribuées : le patinage artistique et le short-track. La ville figure aussi parmi les sites prévus pour les Jeux paralympiques.",
+      "Le reste serait réparti dans tout le pays. Genève recevrait le curling et le patinage de vitesse, Crans-Montana le ski alpin, tandis que Zurich, Zoug et Lugano se partageraient le hockey. Au total, environ 120 compétitions sont envisagées, avec une règle affichée : s'appuyer sur les infrastructures existantes, rénovées si nécessaire.",
+      "Côté argent, le budget global est estimé à environ 2,2 milliards de francs, étalés sur dix ans et financés principalement par des fonds privés. Les recettes attendues viennent notamment des sponsors, des billets, des produits dérivés et d'une contribution du CIO.",
+      "Les 200 millions fédéraux ont des destinations précises : 80 millions pour d'autres charges de l'organisateur, dont les sites de compétition, 60 millions pour les Jeux paralympiques, 50 millions pour réduire le prix des transports publics des spectateurs et 10 millions de réserve. La sécurité assurée par la Confédération vient en plus : elle est estimée entre 40 et 80 millions.",
+      "Une condition compte particulièrement pour les contribuables vaudois : les cantons et les communes doivent apporter au moins autant que la Confédération, soit au moins 200 millions à eux tous. La part de Vaud et de Lausanne ne ressort pas des documents que nous avons consultés. La répartition entre les cantons qui accueillent des épreuves et les autres doit encore être fixée, selon le Département fédéral de la défense, de la protection de la population et des sports.",
+      "En cas de déficit, la Confédération ne garantit rien. L'association organisatrice prévoit une garantie privée de 200 millions, soit environ 10 % des coûts, ainsi qu'une réserve budgétaire.",
+      "Ce dossier arrive après plusieurs échecs. Les Grisons ont rejeté une candidature en 2013 puis une autre en 2017, et le Valais a enterré « Sion 2026 » dans les urnes en 2018. La Suisse n'a plus accueilli de Jeux d'hiver depuis Saint-Moritz, en 1948. Depuis fin 2023, elle bénéficie d'un « dialogue privilégié » avec le CIO : jusqu'à fin 2027, elle peut préparer son projet sans concurrent.",
+      "C'est précisément ce calendrier qui a pesé contre un vote national. Selon le Conseil fédéral et l'Office fédéral du sport, un scrutin aurait risqué de n'intervenir qu'après cette fenêtre. L'UDC, le PS et les Verts ont contesté cette approche et réclamé un vote national, même si le débat au National a montré des partis divisés. A Lausanne, les Vert-e-s réclamaient déjà un vote populaire en décembre 2023, en soulevant aussi les questions de climat, de neige artificielle, de coûts et de transports.",
+      "Les partisans défendent au contraire un projet sobre, sans nouvelles constructions ni village olympique, capable de renforcer l'image du pays. Au National, des élus ont aussi fait valoir que cantons et communes pourraient encore se prononcer. Les sources consultées ne mentionnent toutefois aucune date de votation dans le canton de Vaud.",
+      "Ce que ça change pour vous, dans l'immédiat : rien dans votre quotidien. Mais trois points méritent d'être suivis : le montant demandé aux collectivités vaudoises, la manière dont il sera décidé, et ce que prévoira précisément le programme lausannois, qui reste une planification susceptible d'évoluer.",
+      "La suite se jouera vite. L'association doit finaliser son dossier avec le CIO, qui devrait se prononcer lors de sa session du printemps 2027. Si la réponse est positive, Lausanne, siège du CIO depuis 1915, aurait une dizaine d'années pour préparer sa soirée d'ouverture."
+    ],
+    "sources": [
+      {
+        "name": "DDPS – Le Parlement approuve 200 millions de francs pour les JO 2038",
+        "url": "https://www.vbs.admin.ch/fr/parlement-jeux-olympiques-et-paralympiques-hiver-2038"
+      },
+      {
+        "name": "Office fédéral du sport – Jeux olympiques et paralympiques d'hiver 2038",
+        "url": "https://www.baspo.admin.ch/fr/jeux-olympiques-et-paralympiques-dhiver-2038-en-suisse"
+      },
+      {
+        "name": "Conseil fédéral – communiqué du 22 juin 2026",
+        "url": "https://www.admin.ch/fr/newnsb/7iIRMEMkv2BfWdt_xR7-3"
+      },
+      {
+        "name": "Radio Lac (Keystone-ATS) – Pas de vote populaire sur les JO 2038",
+        "url": "https://www.radiolac.ch/actualite/suisse/pas-de-vote-populaire-sur-lorganisation-des-jo-dhiver-2038/"
+      },
+      {
+        "name": "Blick (ATS) – débat au Conseil national",
+        "url": "https://www.blick.ch/fr/sport/jeux-olympiques/jeux-olympiques-de-2038-la-suisse-fait-un-pas-decisif/sw0twjc"
+      },
+      {
+        "name": "Blick – Ce qu'il faut savoir sur les Jeux d'hiver 2038",
+        "url": "https://www.blick.ch/fr/sport/jeux-olympiques/ce-quil-faut-savoir-sur-les-jeux-dhiver-2038-en-suisse/w2cr3fs"
+      },
+      {
+        "name": "Dicolympique – Suisse 2038, la phase politique d'abord",
+        "url": "https://www.dicolympique.fr/suisse-2038-la-phase-politique-dabord/"
+      },
+      {
+        "name": "Vert-e-s lausannois-es – interpellation de décembre 2023",
+        "url": "https://vert-e-s-vd.ch/lausanne/blog/intervention-communale/des-jeux-olympiques-en-suisse-et-a-lausanne-lepreuve-de-democratie-directe-a-t-elle-disparu-du-programme"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "mountain"
+  },
   {
     "slug": "lausanne-grand-pont-ferme-aux-voitures-16-janvier-2027-chauderon-bus-taxis-exceptions-parkings",
     "title": "Lausanne : le Grand-Pont fermé aux voitures dès le 16 janvier, ce qu'il faut savoir avant de prendre le volant",
