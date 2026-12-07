@@ -1,5 +1,45 @@
 [
   {
+    "slug": "velos-libre-service-region-nyon-32-communes",
+    "title": "Vélos en libre-service : la région de Nyon double son réseau et passe à 32 communes",
+    "category": "Mobilité",
+    "date": "2026-12-07",
+    "summary": "Seize communes de plus et 30 emplacements supplémentaires : le réseau nyonnais de vélos électriques s'étend dans les prochaines semaines, avec un parc inchangé de 450 vélos. Il reste distinct de celui de Lausanne-Morges.",
+    "body": [
+      "De 16 à 32 communes : le réseau de vélos électriques en libre-service de la région de Nyon change d'échelle, huit mois seulement après son retour dans les rues. L'organisme intercommunal Région de Nyon a annoncé ce lundi 7 décembre l'arrivée de seize nouvelles communes, à concrétiser ces prochaines semaines. Le nombre d'emplacements doit passer de 70 à 100.",
+      "Les nouvelles venues sont Arnex-sur-Nyon, Begnins, Borex, Bursinel, Chavannes-des-Bois, Chéserex, Crassier, Duillier, Genolier, Gilly, Gingins, Givrins, La Rippe, Luins, Signy-Avenex et Vinzel. Gland et Founex, déjà partenaires, étoffent de leur côté leur offre.",
+      "La liste dessine une extension vers les villages. On y trouve des localités viticoles de La Côte, comme Luins, Vinzel ou Begnins, et des communes situées entre le lac et le Jura, comme Gingins, Givrins ou Genolier. Pour leurs habitants, un deux-roues partagé devient une option sans devoir d'abord rejoindre l'un des emplacements existants.",
+      "Le contexte explique l'enjeu. Le service avait été interrompu à l'été 2025 en raison d'un recours juridique. Il n'est revenu qu'en avril 2026, avec l'opérateur Voi, à Nyon et dans quinze communes voisines, dont Rolle, Gland, Coppet, Trélex et Bursins. La flotte comptait alors environ 450 vélos répartis sur 70 emplacements.",
+      "Depuis, la fréquentation a suivi. Selon Région de Nyon, quelque 5000 usagers réguliers ont effectué plus de 100 000 trajets entre avril et novembre. C'est déjà davantage que les 85 189 trajets enregistrés durant toute l'année 2024, avant l'interruption. L'écart est d'au moins 17 %, alors que la saison 2026 n'a commencé qu'au printemps.",
+      "Rapportés au parc, ces 100 000 trajets représentent plus de 200 courses par vélo en un peu plus de sept mois, soit environ une par jour. Il s'agit d'une moyenne calculée par nos soins : l'usage réel varie forcément d'un emplacement à l'autre et d'une saison à l'autre, et aucun détail par commune n'a été communiqué dans les informations consultées.",
+      "Un point mérite l'attention : le nombre de vélos ne bouge pas. Les 450 machines actuelles devront desservir 100 emplacements au lieu de 70. En moyenne théorique, cela fait passer d'un peu plus de six vélos par emplacement à quatre et demi. La disponibilité aux heures de pointe, en particulier près des gares, sera donc à observer une fois les nouveaux points en service.",
+      "Ce que ça change concrètement ? Dans les seize communes concernées, il faudra d'abord guetter l'installation des emplacements, leur localisation exacte n'étant pas détaillée dans l'annonce. Avant un premier trajet, mieux vaut vérifier dans l'application de l'opérateur où se trouvent les vélos, où l'on peut les rendre et à quel tarif. Et comme tous les points ne seront pas forcément ouverts le même jour, ne comptez pas encore sur eux pour un rendez-vous serré.",
+      "Attention aussi à la frontière entre les réseaux. Plus à l'est, l'agglomération Lausanne-Morges dispose de son propre service, exploité par Lime : plus de 900 vélos électriques dans 27 communes, selon la Ville de Morges. Ce réseau, porté notamment par Lausanne Région, Région Morges, l'EPFL et l'UNIL, a été annoncé comme déployé en juillet.",
+      "Les deux offres reposent sur des opérateurs différents, donc sur des applications différentes, et les informations consultées n'indiquent aucune passerelle entre elles. Un pendulaire qui circule entre Morges et Nyon en train devra ainsi prévoir les deux s'il veut pédaler à chaque bout du trajet. Côté lausannois et morgien, la commune précise que les vélos se rendent uniquement aux emplacements autorisés affichés dans l'application, avec une photo à la fin de la course.",
+      "Prochaine étape : le déploiement des stations dans les nouvelles communes, annoncé pour ces prochaines semaines, sans date précise. Le vrai test viendra ensuite avec le retour des beaux jours, quand un réseau deux fois plus étendu en nombre de communes devra montrer qu'il reste bien approvisionné avec la même flotte."
+    ],
+    "sources": [
+      {
+        "name": "La Télé / Keystone-ATS : seize communes rejoignent le réseau (7 décembre 2026)",
+        "url": "https://latele.ch/articles/nyon-seize-communes-rejoignent-le-reseau-de-velos-en-libre-service"
+      },
+      {
+        "name": "Swissinfo / Keystone-ATS : retour des vélos dans la région de Nyon (avril 2026)",
+        "url": "https://www.swissinfo.ch/fre/retour-des-v%C3%A9los-en-libre-service-dans-la-r%C3%A9gion-de-nyon/91293476"
+      },
+      {
+        "name": "Ville de Morges : le réseau régional de vélos en libre-service est déployé",
+        "url": "https://www.morges.ch/actualites/le-reseau-regional-de-velos-en-libre-service-est-deploye-213418"
+      },
+      {
+        "name": "Ville de Morges : mode d'emploi du service Lime",
+        "url": "https://www.morges.ch/vivre-a-morges/a-pied-et-a-velo/publibike-velos-en-libre-service-10995"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "velo"
+  },
+  {
     "slug": "rc1-morges-saint-prex-travaux-principaux-reportes-2027-route-du-lac-velo-11-millions-20-6-millions",
     "title": "Route du Lac entre Saint-Prex et Morges : le chantier cycliste de 20 millions glisse à 2027",
     "category": "Mobilité",
