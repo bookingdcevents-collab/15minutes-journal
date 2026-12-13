@@ -227,6 +227,23 @@ def scene(motif, color):
         p.line([(590, g-215), (575, g-265), (625, g-270)], p.white, 10)
         p.line([(430, g-215), (420, g-245)], p.white, 10); p.rect(385, g-258, 455, g-240, p.white, r=8)
         p.ell(455, 60, 545, 150, p.white); p.text((500, 105), "P", 60, p.dark)
+    elif motif == "neige":
+        for x, y, r in ((90, 90, 7), (180, 200, 5), (300, 70, 6), (420, 160, 8), (540, 60, 5), (640, 190, 7), (760, 90, 6), (880, 210, 8), (940, 70, 5), (60, 290, 6), (250, 330, 4), (900, 340, 6)):
+            p.ell(x-r, y-r, x+r, y+r, p.white)
+        p.poly([(0, g), (0, 390), (210, 330), (430, g)], p.light)
+        p.poly([(570, g), (800, 350), (W, 400), (W, g)], p.light)
+        p.rect(0, g-12, W, g, p.white)
+        # chasse-neige : benne, cabine, lame
+        p.rect(250, 290, 500, 420, p.mid, r=14)
+        p.rect(510, 250, 670, 420, p.white, r=22)
+        p.rect(560, 272, 648, 335, p.dark, r=8)
+        p.rect(565, 228, 615, 250, p.light, r=6)
+        p.rect(240, 405, 690, 440, p.white, r=8)
+        for x in (320, 430, 600):
+            p.ell(x-52, g-104, x+52, g, p.dark); p.ell(x-20, g-72, x+20, g-32, p.light)
+        p.line([(680, 420), (730, 430)], p.white, 12)
+        p.poly([(725, 350), (765, 350), (815, g), (735, g)], p.white)
+        p.poly([(770, g), (800, 420), (870, 400), (925, 450), (960, g)], p.white)
     elif motif == "river":
         p.ell(800, 55, 900, 155, p.white)
         p.rect(0, 300, W, g, p.mid)
