@@ -46,5 +46,18 @@
     "page": false,
     "manuel": true,
     "note": "texte fourni à Diego, publié à la main"
+  },
+  "gare-de-morges-chantier-demarre-ce-qui-change-voyageurs-2027": {
+    "date": "2026-12-14 21h",
+    "page": true,
+    "groupes": [
+      "T'es de Morges si...",
+      "t'es d'Etoy si...",
+      "Tu es de Saint Prex si...",
+      "GLAND-ROLLE-NYON: Information & Publicité",
+      "t'es de Bussigny si ...",
+      "Loccation Appartements à Lausanne (partage envoyé, approbation éventuelle des admins non confirmée)"
+    ],
+    "image_chatgpt": false
   }
 }
