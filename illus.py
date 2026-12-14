@@ -244,6 +244,14 @@ def scene(motif, color):
         p.line([(680, 420), (730, 430)], p.white, 12)
         p.poly([(725, 350), (765, 350), (815, g), (735, g)], p.white)
         p.poly([(770, g), (800, 420), (870, 400), (925, 450), (960, g)], p.white)
+    elif motif == "sante":
+        building(p, 60, g, 170, 230, p.mid, wf=p.light)
+        building(p, 775, g, 170, 280, p.mid, wf=p.light)
+        p.ell(330, 90, 520, 280, p.white); p.ell(480, 90, 670, 280, p.white)
+        p.poly([(342, 225), (658, 225), (500, 420)], p.white)
+        p.line([(250, 230), (400, 230), (440, 160), (500, 310), (550, 200), (580, 230), (750, 230)], p.dark, 12)
+        for x in (290, 710):
+            person(p, x, g+30, 165, p.light)
     elif motif == "river":
         p.ell(800, 55, 900, 155, p.white)
         p.rect(0, 300, W, g, p.mid)
