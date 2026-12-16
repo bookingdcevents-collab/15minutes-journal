@@ -1,5 +1,45 @@
 [
   {
+    "slug": "lausanne-step-vidy-permis-nouvelle-ligne-incineration-boues-93-millions-2031",
+    "title": "Vidy : feu vert pour un four à boues à 93 millions qui chauffera encore Lausanne",
+    "category": "Région",
+    "date": "2026-12-16",
+    "summary": "La STEP lausannoise a obtenu le permis de construire pour sa nouvelle ligne d'incinération. Travaux dès 2027, mise en service en 2031 : ce que cela change pour la chaleur, l'air et la facture.",
+    "body": [
+      "Les boues tirées des eaux usées ne disparaissent pas toutes seules. À Vidy, elles sont brûlées dans un four dont le successeur vient de franchir une étape décisive : la société Epura SA a annoncé lundi 14 décembre avoir obtenu le permis de construire pour une nouvelle ligne d'incinération. Devisée à 93 millions de francs et cautionnée par la Ville de Lausanne, elle doit entrer en chantier à partir de 2027, pour une mise en service prévue en 2031.",
+      "L'installation est dimensionnée pour traiter 48 000 tonnes de boues par an, avec un horizon fixé à 2050. Elle ne servira pas qu'aux Lausannois : les boues d'une centaine d'autres stations d'épuration vaudoises continueront d'y être acheminées. Vidy joue ainsi un rôle qui dépasse largement les limites de l'agglomération.",
+      "Pourquoi changer de four ? La ligne actuelle, en service depuis la fin des années 1970, arrive au bout de sa vie. Dans le préavis adressé au Conseil communal en février 2024, la Municipalité la décrivait comme vétuste, avec des équipements électromécaniques d'origine et une capacité devenue insuffisante. La station elle-même, mise en service en 1964, connaît depuis 2015 une vaste transformation, avec notamment un nouveau traitement de l'eau en 2020, puis la digestion des boues en 2021.",
+      "Le droit fédéral pèse aussi dans la balance. L'ordonnance sur les déchets exige que les boues d'épuration soient traitées par voie thermique et que le phosphore qu'elles contiennent soit récupéré. Selon le préavis, les cendres du futur four devront être transportées par camion vers une usine chargée d'en extraire cette ressource, précieuse notamment pour les engrais.",
+      "Les chiffres de 2022 donnent la mesure de l'activité. Cette année-là, la ligne actuelle a incinéré 22 882 tonnes de boues, dont 13 145 tonnes venues d'autres stations, soit plus de la moitié. La combustion a fourni environ 19 000 mégawattheures de chaleur : près de 13 000 sont partis dans le réseau de chauffage à distance lausannois, le reste a servi aux besoins de la STEP.",
+      "Que change le nouveau four pour les habitants ? La chaleur continuera d'alimenter le chauffage à distance des Services industriels de Lausanne et une partie restera sur le site. D'après le communiqué relayé par Keystone-ATS, la consommation de gaz sera divisée par 2,5.",
+      "L'enjeu touche aussi l'air et le climat. En 2022, les limites fixées pour les rejets à la cheminée n'ont pas toujours été respectées, relève le préavis, et la Direction générale de l'environnement a imposé un plan d'assainissement. Pour la nouvelle ligne, la Ville prévoit des plafonds abaissés de moitié par rapport à l'ordonnance fédérale sur la protection de l'air. Elle attend en outre une forte baisse des émissions de protoxyde d'azote, un puissant gaz à effet de serre : d'environ 13 000 tonnes d'équivalent CO2 à quelque 1 600 tonnes par an.",
+      "Et la facture ? Les informations publiées avec ce permis n'annoncent aucune nouvelle taxe. Le préavis rappelle toutefois que l'élimination des boues de Vidy est financée par les taxes annuelles sur les eaux usées, tandis que les autres stations sont facturées pour les boues qu'elles livrent. Le document ne chiffre pas l'effet du nouveau four par ménage.",
+      "Le cautionnement, lui, n'est pas une subvention : la commune se porte garante de l'emprunt d'Epura SA, une société qui lui appartient entièrement. Dans le préavis, les 93 millions étaient indiqués hors taxes, au stade de l'avant-projet.",
+      "Le calendrier, lui, a glissé. En 2024, la Municipalité tablait sur un permis en 2025 et une mise en service en 2027. L'échéance annoncée aujourd'hui est donc repoussée de quatre ans. Les articles consultés n'en précisent pas les raisons et ne font pas état d'oppositions.",
+      "Les prochaines étapes sont désormais connues dans les grandes lignes : ouverture du chantier à partir de 2027, puis mise en route de la nouvelle ligne en 2031. D'ici là, les installations actuelles devront continuer à absorber les boues de Lausanne et d'une bonne partie du canton."
+    ],
+    "sources": [
+      {
+        "name": "Ville de Lausanne – préavis n° 2024/05 (Epura SA, cautionnements)",
+        "url": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=14717"
+      },
+      {
+        "name": "La Télé / Keystone-ATS – permis pour la ligne d'incinération",
+        "url": "https://latele.ch/articles/step-de-vidy-feu-vert-pour-la-ligne-d-incineration-des-boues"
+      },
+      {
+        "name": "LFM / Keystone-ATS",
+        "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/step-de-vidy-feu-vert-pour-la-ligne-dincineration-des-boues/"
+      },
+      {
+        "name": "Watson / ATS – un projet à 93 millions",
+        "url": "https://www.watson.ch/fr/suisse/vaud/501276633-feu-vert-pour-ce-projet-a-93-millions-a-la-step-de-vidy-a-lausanne"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "step"
+  },
+  {
     "slug": "palm-2025-confederation-cofinancement-40-pour-cent-lausanne-morges-150-millions-mobilite-2028-2032",
     "title": "Agglomération Lausanne-Morges : Berne promet 40 % pour les transports, ce que ça change d’ici 2032",
     "category": "Mobilité",

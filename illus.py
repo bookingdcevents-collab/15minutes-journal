@@ -263,4 +263,14 @@ def scene(motif, color):
         for x, y, r in ((300, 330, 42), (375, 380, 30), (665, 335, 40), (640, 420, 28), (170, 420, 46), (840, 430, 50)):
             p.rect(x-5, y, x+5, y+r+25, p.dark)
             p.ell(x-r, y-r, x+r, y+r, p.dark)
+    elif motif == "step":
+        # station d'épuration : bassins, four avec cheminée, goutte
+        building(p, 620, g, 200, 250, p.mid, wf=p.light)
+        p.rect(845, g-360, 885, g, p.white); p.rect(838, g-372, 892, g-355, p.light)
+        for x, y, r in ((875, 105, 20), (840, 80, 26), (795, 66, 32)):
+            p.ell(x-r, y-r, x+r, y+r, p.soft)
+        for x in (60, 330):
+            p.ell(x, 370, x+250, 470, p.white); p.ell(x+14, 380, x+236, 458, p.light)
+            p.line([(x+20, 418), (x+230, 418)], p.mid, 8); p.ell(x+110, 403, x+140, 433, p.dark)
+        p.poly([(250, 110), (303, 215), (197, 215)], p.white); p.ell(195, 165, 305, 275, p.white)
     return p.out()
