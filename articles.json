@@ -1,5 +1,61 @@
 [
   {
+    "slug": "vaud-vehicules-bruyants-bilan-2026-212-denonces-585-controles",
+    "title": "Bruit au volant : 212 véhicules dénoncés dans le canton de Vaud en 2026, ce que vous risquez",
+    "category": "Mobilité",
+    "date": "2026-12-17",
+    "summary": "La police vaudoise a contrôlé 585 véhicules cette année : 212 ont été dénoncés, 16 saisis et 43 jeux de plaques retirés. Voici les règles, les sanctions et ce qui est prévu en 2027.",
+    "body": [
+      "Faire vrombir son moteur dans la traversée d'un village ou enchaîner les boucles inutiles peut coûter cher. Depuis le début de 2026, la police vaudoise a contrôlé 585 véhicules et en a dénoncé 212 comme non conformes, pour bruit excessif ou d'autres infractions aux règles techniques. Le bilan a été publié ce jeudi 17 décembre par le canton.",
+      "Les chiffres de l'année",
+      "La Police cantonale vaudoise a mené 19 contrôles, avec l'appui d'experts du Service des automobiles et de la navigation (SAN). Ils ont visé des cols, des secteurs en localité et des endroits identifiés comme problématiques. Au total, 16 véhicules ont été saisis et 43 jeux de plaques retirés parce que les engins étaient jugés impropres à la circulation.",
+      "Rapporté au nombre de véhicules examinés, cela représente un peu plus d'un sur trois dénoncé. Attention à l'interprétation : les contrôles sont ciblés. Cette proportion ne dit donc rien de l'ensemble du parc automobile vaudois.",
+      "Et par rapport à 2025 ?",
+      "Un an plus tôt, le bilan arrêté début décembre faisait état de 18 contrôles, 492 véhicules examinés et 269 dénonciations, soit plus de la moitié. Les saisies étaient au nombre de 16, comme cette année, et 31 jeux de plaques avaient été retirés.",
+      "En 2026, la police a donc vu davantage de véhicules, en a dénoncé moins, mais a retiré plus de plaques. Les informations publiées ne permettent pas d'expliquer ces écarts : le choix des lieux, des horaires ou des véhicules arrêtés peut peser lourd. Il serait prématuré d'y voir la preuve que les conducteurs sont devenus plus sages.",
+      "Une opération qui dure depuis 2021",
+      "Ces contrôles renforcés ne sont pas nouveaux. Ils existent depuis le printemps 2021 et associent le SAN, la police cantonale et les polices communales. Le canton leur fixe trois objectifs : réduire le bruit du trafic, améliorer la sécurité routière et sanctionner plus fermement les comportements inadéquats. En mars, la police avait annoncé une intensification des contrôles dès le printemps.",
+      "Ce que la loi interdit",
+      "Le cadre s'est durci au 1er janvier 2025. Selon le service d'information juridique Lex4you, les règles contre le bruit évitable s'appliquent désormais en principe partout et à toute heure, alors qu'elles visaient auparavant surtout certaines zones, comme les quartiers d'habitation, et la nuit.",
+      "Sont notamment proscrits le moteur poussé à haut régime à l'arrêt, la conduite à haut régime à petite vitesse et les pétarades d'échappement. Selon la police, activer un mode « sport » qui provoque un bruit évitable est aussi visé. L'amende peut atteindre 10 000 francs. Laisser chauffer ou tourner inutilement son moteur relève, lui, de l'amende d'ordre à 80 francs.",
+      "Ce que ça change pour vous",
+      "Si vous roulez, une modification non homologuée, par exemple sur l'échappement, n'est pas un détail. Selon le canton, les sanctions peuvent aller jusqu'au retrait du droit de conduire ou à la saisie du véhicule, avec destruction des pièces non homologuées. Avant de monter un accessoire, vérifiez qu'il est autorisé pour votre modèle. Et au feu rouge comme au village, évitez les coups de gaz.",
+      "Si le bruit vous dérange près de chez vous, à Lausanne, Morges ou Cossonay, sachez que les contrôles portent aussi sur les zones en localité jugées problématiques. Le bilan cantonal ne précise en revanche ni les communes concernées ni de canal de signalement particulier.",
+      "Et les radars antibruit ?",
+      "L'idée d'appareils capables de repérer automatiquement les véhicules trop sonores n'a pas abouti à ce stade. Selon la Ligue suisse contre le bruit, qui défend ces radars, le Conseil national a rejeté en juin 2026 une motion demandant une base légale. Le Conseil fédéral avait évoqué des obstacles techniques, notamment des valeurs limites qui diffèrent selon les catégories de véhicules. La police reste donc dépendante des contrôles sur le terrain.",
+      "La suite",
+      "La police cantonale et le SAN annoncent vouloir poursuivre ce travail avec la même intensité en 2027, dans tout le canton."
+    ],
+    "sources": [
+      {
+        "name": "État de Vaud : véhicules bruyants et non conformes, bilan des contrôles 2026",
+        "url": "https://www.vd.ch/actualites/actualite/news/26942-vehicules-bruyants-et-non-conformes-bilan-des-controles-2026"
+      },
+      {
+        "name": "La Télé (Keystone-ATS) : 212 cas dénoncés en 2026",
+        "url": "https://latele.ch/articles/vehicules-bruyants-et-non-conformes-212-cas-denonces-en-2026"
+      },
+      {
+        "name": "État de Vaud : lutte contre les nuisances sonores sur la route (mars 2026)",
+        "url": "https://www.vd.ch/actualites/actualite/news/26113-retour-des-beaux-jours-lutte-contre-les-nuisances-sonores-sur-la-route"
+      },
+      {
+        "name": "blue News (Keystone-ATS) : bilan 2025",
+        "url": "https://www.bluewin.ch/fr/infos/faits-divers/vaud-16-v-hicules-bruyants-et-non-conformes-ont-t-saisis-en-2025-2998833.html"
+      },
+      {
+        "name": "Lex4you : les nouvelles règles sur le bruit routier",
+        "url": "https://www.lex4you.ch/fr/nouvelles/7-reponses-aux-nouvelles-regles-sur-le-bruit-dans-la-circulation-routiere"
+      },
+      {
+        "name": "Ligue suisse contre le bruit : pas de radars antibruit pour le moment",
+        "url": "https://laermliga.ch/fr/pas-de-radars-antibruit-en-suisse-pour-le-moment/"
+      }
+    ],
+    "author": "Mauricio Montero",
+    "motif": "car"
+  },
+  {
     "slug": "urgences-fetes-vaud-quatre-alternatives-permanence-morges-horaires-2026",
     "title": "Malade pendant les Fêtes : où vous faire soigner sans patienter aux urgences",
     "category": "Société",
