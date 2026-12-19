@@ -139,5 +139,20 @@
       "Loccation Appartements à Lausanne (partage envoyé aux admins pour approbation)"
     ],
     "image_chatgpt": true
+  },
+  "tram-lausanne-renens-chaleur-200-arbres-plateforme-vegetalisee-conseil-d-etat-16-decembre-2026": {
+    "date": "2026-12-19 12h",
+    "page": true,
+    "groupes": [
+      "T'es d'Echallens Si ...",
+      "t'es de Bussigny si ...",
+      "T'es d'Yverdon et région si...",
+      "News et bons plans Vevey - Riviera",
+      "Tu es de Saint Prex si...",
+      "T'es de la Broye",
+      "T'es de Morges si...",
+      "Loccation Appartements à Lausanne (partage, en attente d'approbation des admins)"
+    ],
+    "image_chatgpt": true
   }
 }
