@@ -170,5 +170,21 @@
       "Loccation Appartements à Lausanne (partage, en attente d'approbation des admins)"
     ],
     "image_chatgpt": true
+  },
+  "cyberattaque-tl-donnees-clients-volees-strategie-cybersecurite-vaud-18-decembre-2026": {
+    "date": "2026-12-20 17h",
+    "page": true,
+    "groupes": [
+      "Tu es de Saint Prex si...",
+      "T'es d'Echallens Si ...",
+      "t'es de Bussigny si ...",
+      "T'es d'Yverdon et région si...",
+      "T'es de la Broye",
+      "News et bons plans Vevey - Riviera",
+      "T'es de Morges si...",
+      "t'es d'Etoy si...",
+      "Loccation Appartements à Lausanne (partage, éventuellement en attente d'approbation des admins)"
+    ],
+    "image_chatgpt": true
   }
 }
