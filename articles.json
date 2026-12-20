@@ -1,5 +1,48 @@
 [
   {
+    "slug": "cyberattaque-tl-donnees-clients-volees-strategie-cybersecurite-vaud-18-decembre-2026",
+    "title": "Cyberattaque aux tl : des données de clients volées, le jour où Vaud dévoile sa stratégie de cybersécurité",
+    "category": "Mobilité",
+    "date": "2026-12-20",
+    "summary": "Les tl confirment un vol de données clients après la cyberattaque du 15 décembre. Le même jour, le canton de Vaud présentait sa première stratégie de cybersécurité : ce qu'il faut savoir et retenir.",
+    "body": [
+      "Les tl ont confirmé vendredi 18 décembre que des données de clients ont été volées lors de la cyberattaque qui paralyse une partie de leur informatique depuis mardi soir. Le même jour, à quelques kilomètres de là, le Conseil d'État vaudois présentait sa première stratégie cantonale de cybersécurité. Deux annonces distinctes, mais qui se répondent.",
+      "Que s'est-il passé ? Les premières perturbations sont apparues mardi 15 décembre vers 21h30, avec des écrans en panne dans certains bus, selon 20 Minutes. Les tl disent avoir détecté une cyberattaque ce jour-là et pris des mesures de protection immédiates. Mercredi matin, l'information voyageurs en temps réel, le site internet, l'application et la vente de billets en ligne étaient hors service, et de nombreux écrans d'arrêt, y compris ceux du LEB, n'affichaient plus rien.",
+      "Côté exploitation, les bus, les métros et les trams ont continué de rouler normalement. Du personnel a été envoyé aux principaux arrêts pour renseigner les voyageurs, qui ont été renvoyés vers l'application des CFF et l'achat de billets par SMS. Les nouveaux automates du tram restaient utilisables. Selon La Télé, un responsable des tl, Christophe Jemelin, expliquait que la panne découlait des mesures de protection prises mardi soir et que plus de 600 serveurs devaient être contrôlés un par un. Il espérait un retour à la normale jeudi. Vendredi matin, le site des tl restait pourtant inaccessible.",
+      "Vendredi, les tl ont précisé la nature du vol. Les données concernées sont l'identité des clients et des informations liées aux abonnements : adresses postales et électroniques, numéros de téléphone. Selon l'entreprise, aucune coordonnée bancaire et aucun mot de passe n'ont été dérobés, et aucune utilisation frauduleuse n'a été constatée à ce jour. Les tl ont annoncé l'incident aux autorités compétentes en matière de protection des données et de cybersécurité, ainsi qu'aux collectivités partenaires. À ce stade, l'entreprise n'a communiqué ni l'auteur de l'attaque ni la méthode employée.",
+      "Ce que ça change pour vous. Si vous avez un abonnement ou un compte client tl, vos coordonnées de contact sont potentiellement dans la nature. Les tl indiquent ne pas pouvoir encore écrire directement aux personnes touchées et recommandent la plus grande vigilance. Concrètement, un message inattendu qui se réclame des tl, d'une banque ou d'un service public, et qui vous presse de cliquer ou de payer, mérite méfiance. Pour consulter les horaires en temps réel, l'application des CFF reste la solution de remplacement indiquée par l'entreprise. Aucune date de rétablissement complet n'a été annoncée.",
+      "Le contexte cantonal éclaire l'enjeu. Le même vendredi, le Conseil d'État a présenté une Stratégie cantonale de cybersécurité qui vise les particuliers, les entreprises et les collectivités publiques. Elle repose sur trois axes. La cyberprévention : campagnes de sensibilisation et de formation, de l'école au monde professionnel. La cyberrésilience : promouvoir une hygiène numérique de base, comme des mots de passe solides, des sauvegardes et des mises à jour, et aider les organisations à évaluer leur niveau de maturité. La cyberréaction : une méthode de gestion des incidents, des spécialistes mobilisables en cas de crise et des exercices réguliers.",
+      "Le canton chiffre la menace. La Police cantonale a annoncé 28,6 millions de francs de préjudices liés aux cyberescroqueries l'an dernier, un montant qui, selon le communiqué, ne couvre qu'une partie des cyberrisques, accélérés par l'intelligence artificielle. « La menace est réelle et locale », a résumé la conseillère d'État Valérie Dittli, en charge du numérique. Sa collègue Isabelle Moret, à l'économie, a insisté sur la vulnérabilité des PME. Le canton soutient la Trust Valley, qui réunit plus de 300 entreprises autour du Léman.",
+      "Les communes sont aussi concernées. Le président de l'Union des communes vaudoises, Olivier Petermann, a rappelé qu'une convention permet de déployer une force d'intervention cantonale si nécessaire. Elle a été mise en place après les cyberattaques subies par plusieurs communes, dont Rolle et Montreux, selon la dépêche Keystone-ATS.",
+      "Ce que l'on ne sait pas encore. Le communiqué de l'État ne mentionne ni budget, ni calendrier de mise en œuvre, ni nombre de mesures : ces éléments pourraient figurer dans le document complet de la stratégie, joint au communiqué, que nous n'avons pas pu consulter intégralement. Sur le dossier des tl, les prochaines étapes dépendent de la vérification des systèmes : la remise en service du site, de l'application et de la billetterie en ligne, puis d'éventuelles informations individuelles aux clients touchés.",
+      "Cette affaire rappelle que transports publics, communes et PME sont devenus des cibles. Elle illustre la logique de la stratégie vaudoise : on ne peut pas empêcher toutes les attaques, mais on peut mieux s'y préparer et garder le service essentiel en marche, ce que les tl ont réussi côté exploitation. Reste à voir si le canton donnera à cette stratégie des moyens et des échéances précises."
+    ],
+    "sources": [
+      {
+        "name": "État de Vaud – Vaud adopte une stratégie de cybersécurité pour accompagner tout le canton (18.12.2026)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/vaud-adopte-une-strategie-de-cybersecurite-pour-accompagner-tout-le-canton"
+      },
+      {
+        "name": "La Télé / Keystone-ATS – Cyberattaque aux tl : des données de clients volées (18.12.2026)",
+        "url": "https://latele.ch/articles/cyberattaque-au-tl-des-donnees-clients-ont-ete-volees"
+      },
+      {
+        "name": "La Télé – Cyberattaque aux TL : écrans, application et billetterie hors service (17.12.2026)",
+        "url": "https://latele.ch/actualite/articles/cyberattaque-aux-tl-ecrans-application-et-billetterie-hors-service"
+      },
+      {
+        "name": "La Télé / Keystone-ATS – Vaud présente son plan contre les cyberattaques (18.12.2026)",
+        "url": "https://latele.ch/articles/vaud-presente-son-plan-contre-les-cyberattaques"
+      },
+      {
+        "name": "Netzwoche – Cyberangriff trifft Lausanner Verkehrsbetriebe (18.12.2026)",
+        "url": "https://www.netzwoche.ch/news/2026-12-18/cyberangriff-trifft-lausanner-verkehrsbetriebe"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "tram"
+  },
+  {
     "slug": "bouclier-fiscal-vaud-rapport-coges-17-decembre-2026-treize-observations-202-millions-lacunes",
     "title": "Bouclier fiscal vaudois : plus de dix ans de calcul non conforme à la loi, sans tromperie délibérée selon la COGES",
     "category": "Région",
