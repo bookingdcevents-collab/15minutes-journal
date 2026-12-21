@@ -36,7 +36,9 @@
       }
     ],
     "author": "Mauricio Montero",
-    "motif": "communes"
+    "motif": "communes",
+    "image": "morges-budget-2027.jpg",
+    "image_credit": "Illustration générée par IA"
   },
   {
     "slug": "cyberattaque-tl-donnees-clients-volees-strategie-cybersecurite-vaud-18-decembre-2026",
@@ -2939,7 +2941,9 @@
       }
     ],
     "author": "Jean-François Rossel",
-    "motif": "chart"
+    "motif": "chart",
+    "image": "morges-budget-2027.jpg",
+    "image_credit": "Illustration générée par IA"
   },
   {
     "slug": "lausanne-budget-2027-deficit-77-7-millions-preavis-2026-75-initiative-12-pour-cent-communes-junod-eggenberger",
