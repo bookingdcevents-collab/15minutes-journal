@@ -235,5 +235,22 @@
       "Loccation Appartements à Lausanne (partage envoyé aux admins pour approbation)"
     ],
     "image_chatgpt": true
+  },
+  "penurie-logements-vaud-2027-tout-le-canton-concerne-aigle-taux-vacance-0-91-pour-cent-lpppl": {
+    "date": "2026-12-23 16h",
+    "page": true,
+    "groupes": [
+      "T'es d'Echallens Si ...",
+      "Tu es de Saint Prex si...",
+      "News et bons plans Vevey - Riviera",
+      "T'es de Morges si...",
+      "t'es de Bussigny si ...",
+      "T'es d'Yverdon et région si...",
+      "T'es de la Broye",
+      "GLAND-ROLLE-NYON: Information & Publicité",
+      "Loccation Appartements à Lausanne (partage, en attente d'approbation des admins)"
+    ],
+    "image_chatgpt": true,
+    "note": "groupe Etoy introuvable dans la recherche"
   }
 }
