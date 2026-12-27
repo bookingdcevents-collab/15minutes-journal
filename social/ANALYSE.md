@@ -1,43 +1,42 @@
-# Analyse hebdomadaire — 2026-12-20
+# Analyse hebdomadaire — 2026-12-27
 
-**Limites de cette mesure** : GoatCounter non accessible (connexion demandée, pas de session). Les réactions, commentaires et partages ne sont lisibles qu'à l'écran dans les groupes ; 5 groupes sur 11 ont été ouverts. Les « vues » par publication de la Page sont celles de la Page seule ; le tableau de bord (30 jours, 9 733 vues, -82 % vs période précédente) agrège aussi les vues issues des groupes mais ne les attribue pas à un groupe. La Page compte 6 followers (99,5 % des vues viennent de non-abonnés, via lien).
+**Limites** : GoatCounter non accessible (connexion demandée, Diego non connecté → rien relevé : pas de vues par page, pas de référents, pas de clics clic-pub-laforet). Groupes ouverts cette semaine : Saint Prex, Vevey-Riviera, Bussigny (3 sur 11). Les autres : non vérifiable. Facebook n'affiche pas de compteur par publication de groupe dans les résultats de recherche (sauf une réaction à Saint Prex).
 
-## Page Facebook — publications de la semaine (vues affichées sous la publication)
-| Article | Date | Vues Page |
-|---|---|---|
-| Moule quagga / Léman (Région) | 19 déc. | 29 |
-| Bourses artistiques 2027 (Culture) | 15 déc. | 20 |
-| Gare de Morges (Mobilité) | 14 déc. | 15 |
-| Bruit au volant (Mobilité) | 18 déc. | 13 |
-| Impôt à la source 2027 (Économie) | 18 déc. | 10 |
-| Bouclier fiscal / COGES (Région) | 20 déc. | 10 |
-| Cyberattaque tl (Mobilité) | 20 déc. | 1 (publié il y a 1 h) |
+## Page Facebook (30 jours, 27 nov – 26 déc)
+- 15 840 vues (-71 % vs période précédente) ; 99,6 % de non-abonnés ; 6 followers.
+- 31 interactions (-89 %) : 12 réactions, 3 commentaires, 16 partages (partages = surtout les crossposts dans les groupes).
+- Vues du tableau de bord par publication (toutes sources, page + groupes) : 18 déc 18:02 → 718 ; 23 déc 15:27 → 478 ; 14 déc 20:58 → 463/452 ; 22 déc 17:57 → 461 ; 23 déc 15:29 → 438 ; 20 déc 17:58 → 412 ; 20 déc 07:59 → 404 ; 3 déc 10:47 → 395 ; 21 déc 23:42 → 382.
+- Interactions : 18 déc 18:02 (4), 1er déc 20:05 (2), 22 déc 17:56 (2), 20 déc 17:57 (2).
 
-Réactions et commentaires sur la Page : aucun visible. Chaque publication affiche 1 partage (le crosspost).
-
-## Meilleur contenu 30 jours (tableau de bord, toutes sources)
-Gare de Morges 14 déc. 20h58 (453 et 432 vues, la plus forte), publication du 18 déc. 18h02 (450), 3 déc. 10h47 (393), 2 déc. 13h16 (353), 3 déc. 12h58 (339, JO 2038, vu dans le groupe Vevey), 1er déc. 20h05 (333/321, loi énergie), 15 déc. 12h54 (303, bourses), 2 déc. 9h20 (298).
-
-## 10 meilleurs groupes (classement indicatif, score = (réactions + 3×commentaires + 5×partages) / publications)
-| # | Groupe | Score | Publ. semaine | Réact. | Statut |
+## 10 meilleurs groupes (score = (réactions + 3×commentaires + 5×partages) / publications ; semaine du 20 au 27 déc.)
+| # | Groupe | Score | Publ. | Réact. | Statut |
 |---|---|---|---|---|---|
-| 1 | T'es d'Echallens Si ... | 0,29 | 7 | 2 | ok (1 des 3 groupes homonymes vérifié) |
-| 2 | Tu es de Saint Prex si... | 0 | 9 | 0 | ok |
-| 3 | News et bons plans Vevey - Riviera (5,6 K membres) | 0 | 7 | 0 | ok |
-| 4 | Loccation Appartements à Lausanne | 0 | 9 | 0 | attente (approbation admins non confirmée) |
-| 5-10 | Morges, Bussigny, Etoy, Yverdon, Gland-Rolle-Nyon, Nyon, Broye | 0 | 3-9 | ? | non vérifiable |
+| 1 | Tu es de Saint Prex si... | 0,17 | 6 | 1 | ok |
+| 2 | News et bons plans Vevey - Riviera (5,6 K membres) | 0 | 5 | 0 | ok (publications bien présentes) |
+| 3 | t'es de Bussigny si ... | 0 | 6 | 0 | ok (1 publication retrouvée) |
+| 4 | T'es d'Echallens Si ... | 0 | 6 | ? | non vérifiable (sem. précédente : 2 réactions) |
+| 5-10 | Morges, Etoy, Yverdon, Gland-Rolle-Nyon, Broye, Nyon | 0 | 1-6 | ? | non vérifiable |
+| — | Loccation Appartements à Lausanne | 0 | 6 | 0 | attente (approbation admins non confirmée) |
 
-Constat : quasi aucun engagement visible dans les groupes (une seule réaction-type : 2 sur « Bruit au volant » à Echallens). Le groupe Yverdon n'a trouvé aucun résultat pour « 15minutes.ch » (publications possiblement absentes ou en attente).
+Constat : l'engagement visible dans les groupes est quasi nul ; les vues viennent des liens (99,6 % de non-abonnés), donc la diffusion fonctionne sans réactions.
 
-## Articles (vues Page uniquement, GoatCounter indisponible)
-1. Moule quagga (Région) 29 vues ; 2. Bourses artistiques (Culture) 20 ; 3. Gare de Morges (Mobilité) 15, mais n°1 du tableau de bord (453 vues) ; 4. Bruit au volant (Mobilité) 13 ; 5. Impôt à la source (Économie) 10 / Bouclier fiscal (Région) 10.
+## 10 meilleurs articles (vues tableau de bord Facebook ; GoatCounter indisponible)
+1. Publications du 18 déc. 17-18h (impôt à la source / bruit au volant / urgences fêtes, mêmes horaires, attribution exacte incertaine) — 718 vues, 4 interactions
+2. Pénurie de logements Vaud 2027 (23 déc.) — 478 + 438 vues
+3. Gare de Morges (14 déc.) — 463 + 452
+4. Pomy-Longemale village néolithique (22 déc.) — 461
+5. Cyberattaque tl (20 déc.) — 412
+6. Bouclier fiscal / COGES (20 déc.) — 404
+7. Essence / Grand Pont (3 déc., publiés à la main) — 395
+8. Budget Morges 2027 (21 déc.) — 382
+(les vues exactes par article exigent GoatCounter)
 
-## Catégories / sujets qui marchent (tendance faible, échantillon très petit)
-Morges / gare (Mobilité locale), Région (Léman, quagga), Culture régionale, fiscalité pratique (impôt à la source, 1er-3 déc. : électricité, essence, JO 2038 ont aussi dépassé 300 vues).
+## Catégories gagnantes (tendance faible, petit échantillon)
+Logement/argent pratique (pénurie, impôt à la source, essence), mobilité locale (gare de Morges, tl), finances publiques locales (Morges, bouclier fiscal), un sujet « curiosité » régional (Pomy néolithique).
 
 ## Recommandations
-- Utiliser en priorité : Echallens, Vevey-Riviera (5,6 K membres), Saint Prex, Morges (très bon sujet local) ; conserver Etoy, Bussigny.
-- À réévaluer / abandonner : « Loccation Appartements à Lausanne » (groupe de location, partage soumis aux admins, 0 réaction) ; Yverdon tant qu'on ne confirme pas que les publications y passent.
-- Thèmes : mobilité locale (gares, tram), argent pratique (impôts, essence, électricité), Région/Léman.
-- Horaires : meilleurs résultats du tableau de bord à 20h-21h (lun.), 17h-18h (ven.), 10h-13h (début déc.).
-- Pour la prochaine analyse : accès GoatCounter (connexion) et ouvrir chaque groupe, afin d'obtenir réactions/commentaires par groupe et clics sur clic-pub-laforet.
+- Utiliser plus : Saint Prex, Vevey-Riviera (le plus grand groupe), Echallens, Bussigny, Morges.
+- À réévaluer/abandonner : Loccation Appartements à Lausanne (groupe de location, 0 réaction, approbation incertaine) ; Nyon « censure » (1 seule publication, peu de valeur).
+- Thèmes : logement, impôts/prix, mobilité locale, finances communales.
+- Horaires : 17h-18h (le 18 déc. : 718 vues), 15h (23 déc.), 20h-21h (14 déc.).
+- Pour mesurer vraiment : connecter Chrome à GoatCounter (vues par page, référents groupes, clic-pub-laforet).

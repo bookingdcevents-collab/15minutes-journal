@@ -1,102 +1,42 @@
 [
  {
   "nom": "T'es d'Echallens Si ...",
-  "score": 0.29,
-  "publications": 7,
-  "reactions": 2,
-  "commentaires": 0,
-  "partages": 0,
-  "statut": "ok",
-  "membres": null,
-  "note": "vérifié sur 1 des 3 groupes homonymes : 2 réactions sur 'Bruit au volant'",
-  "derniere_analyse": "2026-12-20"
- },
- {
-  "nom": "Tu es de Saint Prex si...",
   "score": 0.0,
-  "publications": 9,
+  "publications": 6,
   "reactions": 0,
   "commentaires": 0,
   "partages": 0,
+  "statut": "non-verifiable",
+  "membres": null,
+  "note": "non revérifié ; semaine précédente : 2 réactions sur 'Bruit au volant'",
+  "derniere_analyse": "2026-12-27"
+ },
+ {
+  "nom": "Tu es de Saint Prex si...",
+  "score": 0.17,
+  "publications": 6,
+  "reactions": 1,
+  "commentaires": 0,
+  "partages": 0,
   "statut": "ok",
   "membres": null,
-  "note": "vérifié : publication 'Bruit au volant' visible, 0 réaction",
-  "derniere_analyse": "2026-12-20"
+  "note": "vérifié : 3 publications visibles (quagga 19/12 : 1 réaction ; budget Morges 21/12 ; pénurie 23/12), 0 commentaire",
+  "derniere_analyse": "2026-12-27"
  },
  {
   "nom": "News et bons plans Vevey - Riviera",
   "score": 0.0,
-  "publications": 7,
+  "publications": 5,
   "reactions": 0,
   "commentaires": 0,
   "partages": 0,
   "statut": "ok",
   "membres": 5600,
-  "note": "vérifié : 3 publications visibles (cyber, impôt, JO 2038), aucune réaction",
-  "derniere_analyse": "2026-12-20"
+  "note": "vérifié : 3 publications visibles (pénurie 23/12, impôt source 18/12, cyber tl 20/12), 0 réaction",
+  "derniere_analyse": "2026-12-27"
  },
  {
   "nom": "T'es de Morges si...",
-  "score": 0.0,
-  "publications": 9,
-  "reactions": 0,
-  "commentaires": 0,
-  "partages": 0,
-  "statut": "non-verifiable",
-  "membres": null,
-  "note": "non vérifié cette semaine (groupe non ouvert)",
-  "derniere_analyse": "2026-12-20"
- },
- {
-  "nom": "t'es de Bussigny si ...",
-  "score": 0.0,
-  "publications": 9,
-  "reactions": 0,
-  "commentaires": 0,
-  "partages": 0,
-  "statut": "non-verifiable",
-  "membres": null,
-  "note": "non vérifié cette semaine (groupe non ouvert)",
-  "derniere_analyse": "2026-12-20"
- },
- {
-  "nom": "Loccation Appartements à Lausanne",
-  "score": 0.0,
-  "publications": 9,
-  "reactions": 0,
-  "commentaires": 0,
-  "partages": 0,
-  "statut": "attente",
-  "membres": null,
-  "note": "publications visibles côté page, 0 réaction ; approbation admins non confirmée ; groupe de location peu adapté à l'actualité",
-  "derniere_analyse": "2026-12-20"
- },
- {
-  "nom": "t'es d'Etoy si...",
-  "score": 0.0,
-  "publications": 8,
-  "reactions": 0,
-  "commentaires": 0,
-  "partages": 0,
-  "statut": "non-verifiable",
-  "membres": null,
-  "note": "non vérifié cette semaine (groupe non ouvert)",
-  "derniere_analyse": "2026-12-20"
- },
- {
-  "nom": "T'es d'Yverdon et région si...",
-  "score": 0.0,
-  "publications": 7,
-  "reactions": 0,
-  "commentaires": 0,
-  "partages": 0,
-  "statut": "non-verifiable",
-  "membres": null,
-  "note": "recherche '15minutes.ch' : aucun résultat (publications absentes ou non indexées / possiblement en attente)",
-  "derniere_analyse": "2026-12-20"
- },
- {
-  "nom": "GLAND-ROLLE-NYON: Information & Publicité",
   "score": 0.0,
   "publications": 6,
   "reactions": 0,
@@ -105,30 +45,90 @@
   "statut": "non-verifiable",
   "membres": null,
   "note": "non vérifié cette semaine (groupe non ouvert)",
-  "derniere_analyse": "2026-12-20"
+  "derniere_analyse": "2026-12-27"
+ },
+ {
+  "nom": "t'es de Bussigny si ...",
+  "score": 0.0,
+  "publications": 6,
+  "reactions": 0,
+  "commentaires": 0,
+  "partages": 0,
+  "statut": "ok",
+  "membres": null,
+  "note": "vérifié : 1 publication visible via recherche (bouclier fiscal), aucun compteur affiché",
+  "derniere_analyse": "2026-12-27"
+ },
+ {
+  "nom": "Loccation Appartements à Lausanne",
+  "score": 0.0,
+  "publications": 6,
+  "reactions": 0,
+  "commentaires": 0,
+  "partages": 0,
+  "statut": "attente",
+  "membres": null,
+  "note": "publications visibles côté page, 0 réaction ; approbation admins non confirmée ; groupe de location peu adapté à l'actualité",
+  "derniere_analyse": "2026-12-27"
+ },
+ {
+  "nom": "t'es d'Etoy si...",
+  "score": 0.0,
+  "publications": 5,
+  "reactions": 0,
+  "commentaires": 0,
+  "partages": 0,
+  "statut": "non-verifiable",
+  "membres": null,
+  "note": "non vérifié cette semaine (groupe non ouvert)",
+  "derniere_analyse": "2026-12-27"
+ },
+ {
+  "nom": "T'es d'Yverdon et région si...",
+  "score": 0.0,
+  "publications": 5,
+  "reactions": 0,
+  "commentaires": 0,
+  "partages": 0,
+  "statut": "non-verifiable",
+  "membres": null,
+  "note": "non vérifié cette semaine (groupe non ouvert)",
+  "derniere_analyse": "2026-12-27"
+ },
+ {
+  "nom": "GLAND-ROLLE-NYON: Information & Publicité",
+  "score": 0.0,
+  "publications": 4,
+  "reactions": 0,
+  "commentaires": 0,
+  "partages": 0,
+  "statut": "non-verifiable",
+  "membres": null,
+  "note": "non vérifié cette semaine (groupe non ouvert)",
+  "derniere_analyse": "2026-12-27"
  },
  {
   "nom": "T'es de Nyon si... t'aimes pas la censure.",
   "score": 0.0,
-  "publications": 3,
+  "publications": 1,
   "reactions": 0,
   "commentaires": 0,
   "partages": 0,
   "statut": "non-verifiable",
   "membres": null,
   "note": "non vérifié cette semaine (groupe non ouvert)",
-  "derniere_analyse": "2026-12-20"
+  "derniere_analyse": "2026-12-27"
  },
  {
   "nom": "T'es de la Broye",
   "score": 0.0,
-  "publications": 3,
+  "publications": 5,
   "reactions": 0,
   "commentaires": 0,
   "partages": 0,
   "statut": "non-verifiable",
   "membres": null,
   "note": "non vérifié cette semaine (groupe non ouvert)",
-  "derniere_analyse": "2026-12-20"
+  "derniere_analyse": "2026-12-27"
  }
 ]
