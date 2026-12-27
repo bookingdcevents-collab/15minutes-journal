@@ -36,7 +36,9 @@
       }
     ],
     "author": "Jean-François Rossel",
-    "motif": "chart"
+    "motif": "chart",
+    "image": "ce-qui-change-1er-janvier-2027.jpg",
+    "image_credit": "Illustration générée par IA"
   },
   {
     "slug": "ecole-professionnelle-payerne-76-millions-commission-unanime-22-decembre-2026-ouverture-2030",
@@ -70,7 +72,9 @@
       }
     ],
     "author": "Mauricio Montero",
-    "motif": "communes"
+    "motif": "communes",
+    "image": "ecole-professionnelle-payerne.jpg",
+    "image_credit": "Illustration générée par IA"
   },
   {
     "slug": "fusions-communes-vaud-1er-janvier-2027-294-communes-vallee-de-joux-gimel-lucens-mathod-suscevaz",
