@@ -303,5 +303,35 @@
     ],
     "image_chatgpt": true,
     "note": "Etoy introuvable dans la recherche : 8 groupes + Loccation"
+  },
+  "tl-lausanne-2027-renforts-lignes-1-6-7-20-21-25-cadence-7-minutes-30-tram-ligne-5-dixieme-rame-printemps": {
+    "date": "2026-12-29 12h",
+    "page": true,
+    "groupes": [
+      "Tu es de Saint Prex si...",
+      "t'es de Bussigny si ...",
+      "T'es d'Echallens Si ...",
+      "News et bons plans Vevey - Riviera",
+      "T'es d'Yverdon et région si...",
+      "T'es de Morges si...",
+      "T'es de la Broye",
+      "Loccation Appartements à Lausanne (partage, en attente d'approbation des admins)"
+    ],
+    "image_chatgpt": true
+  },
+  "cyberattaque-ville-de-lausanne-28-decembre-2026-cellule-de-crise-site-hors-service-force-cantonale-cybersecurite": {
+    "date": "2026-12-29 12h",
+    "page": true,
+    "groupes": [
+      "Tu es de Saint Prex si...",
+      "t'es de Bussigny si ...",
+      "T'es d'Echallens Si ...",
+      "News et bons plans Vevey - Riviera",
+      "T'es d'Yverdon et région si...",
+      "T'es de Morges si...",
+      "T'es de la Broye",
+      "Loccation Appartements à Lausanne (partage, en attente d'approbation des admins)"
+    ],
+    "image_chatgpt": true
   }
 }
