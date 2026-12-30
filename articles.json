@@ -1,5 +1,47 @@
 [
   {
+    "slug": "odyssee-polices-vaudoises-logobject-myabi-xplain-systeme-information-central-adjuge-2900-utilisateurs-deploiement-2030",
+    "title": "Polices vaudoises : après l'échec Xplain, le nouveau système informatique est adjugé, déploiement vers 2030",
+    "category": "Société",
+    "date": "2026-12-30",
+    "summary": "Le Canton de Vaud a confié à LogObject le renouvellement du système d'information central des polices, deux ans après la rupture avec Xplain. Retour sur un projet de 21,8 millions de francs, ses coûts et son calendrier.",
+    "body": [
+      "Huit ans après son lancement, le grand chantier informatique des polices vaudoises repart sur de nouvelles bases. Le 16 décembre 2026, l'État de Vaud a annoncé avoir confié à l'entreprise LogObject AG, basée à Opfikon (ZH), le renouvellement du système d'information central des polices. Le Conseil d'État avait ratifié cette adjudication le 2 décembre. Mais ce nouveau départ ne se comprend qu'à la lumière d'un échec : celui du premier fournisseur, Xplain.",
+      "Le programme « Odyssée » est né en 2018. Son but : remplacer les outils informatiques que la Police cantonale et les polices communales utilisent au quotidien pour consigner leurs interventions, rédiger leurs rapports et échanger des informations. Après un appel d'offres, la société Xplain AG, d'Interlaken, avait été retenue avec son produit Polaris. En 2021, le Grand Conseil a voté un crédit d'investissement de 11,281 millions de francs pour la part cantonale. Les polices communales devaient apporter 10,508 millions, pour un investissement brut de 21,789 millions.",
+      "Le projet a déraillé. Le 10 mai 2023, Xplain a été victime d'une cyberattaque d'ampleur, avec une fuite de données sensibles, dont une partie a été publiée sur le darknet. Selon l'État de Vaud, aucune donnée sensible concernant le canton n'a été diffusée. Mais le programme accumulait déjà des mois de retard, et des problèmes de qualité du produit avaient fait naître, selon le Conseil d'État, des « doutes sérieux » sur la capacité du fournisseur à livrer. Le 7 février 2024, le gouvernement a rompu le contrat avec effet immédiat, pour limiter le risque financier et opérationnel.",
+      "La facture de cet épisode est précisément documentée. Un accord amiable a été signé avec Xplain en mars 2024 : l'État lui a versé 1,275 million de francs pour les prestations déjà fournies, et le canton précise qu'il ne s'agit pas d'une indemnité. Au total, 2,856 millions de francs ont été payés à Xplain depuis le début du projet, sur des contrats d'une valeur de 6,35 millions. À la date de la rupture, un peu plus de 10 % de l'enveloppe totale avait été engagé, surtout pour des spécifications détaillées et l'harmonisation des processus entre corps de police. Ce travail de fond, lui, doit pouvoir être réutilisé.",
+      "Que dit le nouvel appel d'offres ? Lancé fin août 2026, il n'a reçu qu'une seule offre, celle de LogObject. La solution proposée, nommée myABI, est décrite par l'État comme déjà utilisée par une large majorité des cantons suisses. Le cahier des charges a été durci sur la protection des données et la sécurité de l'information, et il intègre la numérisation des échanges avec la justice, une obligation fixée par le droit fédéral. Environ 2 900 utilisateurs sont concernés, répartis entre la Police cantonale et les polices communales.",
+      "Ce que ça change concrètement ? Pour les habitants, rien de visible à court terme : aucun document officiel ne décrit de nouveau service direct au public. L'effet attendu est indirect. L'objectif affiché est que les policiers saisissent une information une seule fois, et puissent rédiger rapports, plaintes et auditions depuis le terrain, plutôt que de retourner au poste. Le système doit aussi faciliter les échanges avec les polices des autres cantons, utile dans une région où les enquêtes ne s'arrêtent pas à la frontière cantonale. Les exigences de sécurité renforcées répondent, elles, directement aux leçons de l'affaire Xplain.",
+      "Le calendrier est long. Les travaux démarrent en 2027 avec le fournisseur et des représentants de tous les corps de police vaudois, et le déploiement est prévu autour de 2030. D'ici là, les outils actuels doivent continuer à fonctionner : en 2024, le Conseil d'État les jugeait « utilisables » tout en admettant que leur modernisation restait nécessaire, ce qui a imposé des développements pour les maintenir en service.",
+      "Plusieurs questions restent ouvertes. Le communiqué du 16 décembre ne chiffre pas le coût du nouveau contrat et ne dit pas comment il sera réparti entre le canton et les communes ; les documents consultés ne permettent donc pas de savoir si l'enveloppe de 21,789 millions votée en 2021 sera suffisante ou respectée. Le fait qu'un seul soumissionnaire se soit présenté limite aussi la marge de négociation de l'État, même si aucun document ne fait état d'un problème à ce sujet. Ce sont des points que le Grand Conseil, qui avait voté le crédit initial, pourrait chercher à éclaircir.",
+      "Du côté des responsables, le message est celui de la reprise en main : la Commandante de la Police cantonale, Sylvie Bula, et le directeur de la Direction générale du numérique et des systèmes d'information, Patrick Amaru, sont les interlocuteurs désignés dans le communiqué. La suite du dossier se jouera en 2027, avec les premières étapes de mise en œuvre, puis la longue montée en charge jusqu'à la fin de la décennie."
+    ],
+    "sources": [
+      {
+        "name": "État de Vaud – Polices vaudoises : le renouvellement du système d'information central est adjugé à LogObject (16.12.2026)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/polices-vaudoises-le-renouvellement-du-systeme-dinformation-central-est-adjuge-a-logobject"
+      },
+      {
+        "name": "État de Vaud – Programme Odyssée : le Canton met un terme à sa collaboration avec Xplain (08.02.2024)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/programme-odyssee-le-canton-de-vaud-met-un-terme-a-sa-collaboration-avec-la-societe-xplain-1707385430"
+      },
+      {
+        "name": "État de Vaud – Programme Odyssée : accord signé avec Xplain AG (mars 2024)",
+        "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/programme-odyssee-accord-signe-entre-le-canton-de-vaud-et-xplain-ag-1711024480"
+      },
+      {
+        "name": "Conseil d'État – Réponse à l'interpellation 24_INT_28 sur le programme Odyssée (juin 2024)",
+        "url": "https://vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2022-2027/24_INT_28_TexteCE.pdf"
+      },
+      {
+        "name": "La Télé / Keystone-ATS – Odyssée : LogObject fournira le système informatique vaudois (16.12.2026)",
+        "url": "https://latele.ch/articles/programme-informatique-odyssee-nouveau-systeme-central-adjuge"
+      }
+    ],
+    "author": "Jean-François Rossel",
+    "motif": "chart"
+  },
+  {
     "slug": "tl-lausanne-2027-renforts-lignes-1-6-7-20-21-25-cadence-7-minutes-30-tram-ligne-5-dixieme-rame-printemps",
     "title": "tl en 2027 : au-delà du tram, dix lignes renforcées à Lausanne",
     "category": "Mobilité",
